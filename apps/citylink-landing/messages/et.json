@@ -1,0 +1,139 @@
+{
+  "nav": {
+    "platform": "Platvorm",
+    "solutions": "Lahendused",
+    "technology": "Tehnoloogia",
+    "interactiveCity": "Virtuaallinn",
+    "industries": "Tööstused",
+    "research": "Uuringud",
+    "company": "Ettevõte",
+    "myCityLink": "Minu citylinks",
+    "bookDemo": "Broneeri demo",
+    "language": "Keel",
+    "openMenu": "Ava menüü",
+    "closeMenu": "Sulge menüü",
+    "brandTagline": "Linna tehnoloogia platvorm"
+  },
+  "hero": {
+    "brand": "citylinks",
+    "badge": "Ühendatud linna taristu",
+    "title": "Üks ühendatud platvorm",
+    "titleHighlight": "nutikamatele linnadele",
+    "description": "Ühenda linna taristu, IoT, GIS ja operatsioonid ühes platvormis.",
+    "primaryCta": "Avasta citylinks",
+    "secondaryCta": "Broneeri demo",
+    "tertiaryCta": "Avasta interaktiivne linn"
+  },
+  "introduction": {
+    "badge": "citylinks",
+    "title": "Üks digitaalne kiht linnadele",
+    "subtitle": "citylinks ühendab killustunud linnasüsteemid üheks operatiivseks platvormiks.",
+    "inputs": {
+      "citySystems": "Linnasüsteemid",
+      "sensors": "Andurid",
+      "gis": "GIS",
+      "operationalData": "Operatiivandmed"
+    },
+    "platformLabel": "Integratsiooni- ja andmeplatvorm",
+    "output": "Üks ühendatud linnaplatform"
+  },
+  "challenges": {
+    "badge": "Linna väljakutsed",
+    "title": "Linnad seisavad silmitsi killustunud taristuga",
+    "subtitle": "Kaasaegsed linnad loovad väärtuslikke andmeid — kuid süsteemid suhtlevad harva tõhusalt.",
+    "items": {
+      "0": { "title": "Ühendamata taristu", "description": "Füüsilised varad ja digitaalsed süsteemid töötavad eraldi." },
+      "1": { "title": "Mitmed sõltumatud süsteemid", "description": "Jäätmed, liiklus, keskkond ja teenused kasutavad eraldi tööriistu." },
+      "2": { "title": "Piiratud reaalajas nähtavus", "description": "Operatsioonimeeskondadel puudub ühendatud linna ülevaade." },
+      "3": { "title": "Käsitsi operatsioonid", "description": "Koordineerimine sõltub telefonikõnedest ja tabelarvutustest." },
+      "4": { "title": "Andmesaared", "description": "GIS, IoT ja omavalitsuse andmed jäävad eraldi." },
+      "5": { "title": "Ebaefektiivsed marsruudid", "description": "Sõidukipargi ja kogumismarsruutide reaalajas optimeerimine puudub." },
+      "6": { "title": "Hilinenud intsidentide tuvastamine", "description": "Probleemid ilmnevad hilja ilma ühendatud jälgimiseta." },
+      "7": { "title": "Keeruline taristu haldamine", "description": "Kasvavad linnad koormavad olemasolevaid operatiivseid tööriistu." }
+    }
+  },
+  "solution": {
+    "badge": "citylinks lahendus",
+    "title": "Üks digitaalne operatiivkiht",
+    "subtitle": "citylinks loob ühendatud taristukihi füüsiliste süsteemide ja linnaoperatsioonide vahel.",
+    "layers": {
+      "infrastructure": "Linna taristu",
+      "dataLayer": "citylinks andmekiht",
+      "platform": "citylinks platvorm",
+      "operations": "Armatuurlaud ja operatsioonid"
+    }
+  },
+  "capabilities": {
+    "badge": "Põhivõimekused",
+    "title": "Loodud ühendatud linnaoperatsioonideks",
+    "subtitle": "Platvormi moodulid jälgimiseks, integreerimiseks ja koordineerimiseks.",
+    "monitoring": { "title": "Linna jälgimine", "description": "Näe, mis linnas toimub, ühest operatiivsest vaatest." },
+    "iot": { "title": "IoT ühenduvus", "description": "Ühenda linna taristu ilma olemasolevaid süsteeme ümber ehitamata." },
+    "gis": { "title": "GIS integratsioon", "description": "Kaardikihid, taristuobjektid ja ruumiline kontekst igale operatsioonile." },
+    "fleet": { "title": "Sõidukipargi operatsioonid", "description": "Jälgi sõidukeid, marsruute ja omavalitsuse sõidukipargi toimivust reaalajas." },
+    "environment": { "title": "Keskkonnaseire", "description": "Ilm, õhukvaliteet, müra ja keskkonnaandurite andmed." },
+    "infrastructure": { "title": "Taristu nähtavus", "description": "Ühendatud vaade hoonetest, kommunaalteenustest ja avalikust taristust." },
+    "citizen": { "title": "Kodanikuteenused", "description": "Suuna aruanded ja taotlused vastavatesse linnaosakondadesse." },
+    "apis": { "title": "Avatud API-d", "description": "Integreeri välissüsteemid ja omavalitsuse rakendused avatud liideste kaudu." }
+  },
+  "howItWorks": {
+    "badge": "Kuidas citylinks töötab",
+    "title": "Ühendusest operatsioonideni",
+    "subtitle": "Neljaastmeline arhitektuur ühendatud linna taristule.",
+    "steps": {
+      "connect": { "title": "Ühenda", "description": "Ühenda seadmed, andurid ja olemasolevad omavalitsuse süsteemid." },
+      "collect": { "title": "Kogu", "description": "Too linnaandmed kõigist allikatest ühele platvormile." },
+      "visualize": { "title": "Visualiseeri", "description": "Mõista linnaoperatsioone kaartide ja armatuurlaudade kaudu." },
+      "operate": { "title": "Operatsioon", "description": "Koordineeri teenuseid, sõidukiparki ja taristut ühelt kihilt." }
+    }
+  },
+  "metrics": {
+    "badge": "Platvormi eelised",
+    "title": "Kontseptuaalne platvormi väärtus",
+    "subtitle": "Ühendatud linna taristu eelised — mitte kasutuse statistika.",
+    "items": {
+      "0": { "value": "1", "label": "Ühendatud platvorm", "description": "Üks kiht linnaoperatsioonideks" },
+      "1": { "value": "6+", "label": "Linnasüsteemid", "description": "Jäätmed, sõidukipark, liiklus ja muu" },
+      "2": { "value": "Reaalajas", "label": "Taristu nähtavus", "description": "Elav operatiivne kontekst" },
+      "3": { "value": "Avatud", "label": "Integratsiooni arhitektuur", "description": "Ühenda olemasolevad süsteemid" },
+      "4": { "value": "Linna ulatuses", "label": "Skaleeritavus", "description": "Pilootprojektist täieliku kasutuselevõtuni" }
+    }
+  },
+  "cta": {
+    "title": "Näe oma linna ühe ühendatud süsteemina.",
+    "description": "Broneeri demo, et avastada, kuidas citylinks ühendab linna taristu, IoT ja GIS üheks platvormiks.",
+    "primaryCta": "Broneeri demo",
+    "secondaryCta": "Avasta platvorm"
+  },
+  "footer": {
+    "tagline": "Ühendatud digitaalne taristu ühendatud linnadele. Ühendab linnasüsteeme, andmeid ja operatsioone.",
+    "platform": "Platvorm",
+    "platformOverview": "Platvormi ülevaade",
+    "technology": "Tehnoloogia",
+    "interactiveCity": "Interaktiivne linn",
+    "dashboardDemo": "Armatuurlaua demo",
+    "solutions": "Lahendused",
+    "company": "Ettevõte",
+    "about": "Meist",
+    "privacy": "Privaatsuspoliitika",
+    "terms": "Kasutustingimused",
+    "faq": "KKK",
+    "copy": "© {year} citylinks. Kõik õigused kaitstud.",
+    "prototypeNote": "Prototüübi veebisait — ainult demoandmed.",
+    "email": "info@citylinks.ir"
+  },
+  "metadata": {
+    "title": "citylinks — Ühendatud platvorm nutikamatele linnadele",
+    "description": "citylinks ühendab linna taristu, IoT-seadmed, GIS-andmed ja omavalitsuse süsteemid üheks platvormiks linnaoperatsioonideks."
+  },
+  "theme": {
+    "switchToLight": "Lülitu heledale režiimile",
+    "switchToDark": "Lülitu tumedale režiimile"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Tundub, et see tee pole veel ühendatud.",
+    "description": "Otsitav leht ei kuulu citylinks võrku.",
+    "home": "Tagasi citylinksi"
+  }
+}

@@ -1,0 +1,873 @@
+{
+  "common": {
+    "comingSoon": "Peagi tulemas",
+    "demoData": "Demoandmed",
+    "demoVisualization": "Demo visualiseerimine",
+    "explore": "Avasta →",
+    "placeholder": "Kohatäide tulevase sisu jaoks",
+    "teamMember": "Meeskonnaliige",
+    "sendRequest": "Saada päring",
+    "sending": "Saadan...",
+    "sendFailed": "Päringu saatmine ebaõnnestus. Kirjutage aadressile info@citylinks.ir või proovige uuesti.",
+    "requestReceived": "Päring vastu võetud",
+    "requestReceivedDesc": "Täname, et võtsite citylinksiga ühendust. Vastame ühe tööpäeva jooksul.",
+    "exitDemo": "← Välju demost",
+    "exit": "Välju",
+    "allDataDemo": "Kõik andmed on demo/näidis",
+    "demoEnvironment": "Demo keskkond",
+    "prototypeLogin": "Prototüübi sisselogimine",
+    "demoAuthNote": "Demo autentimine — mis tahes mandaadid annavad juurdepääsu armatuurlauale.",
+    "forgotPassword": "Unustasin parooli",
+    "welcomeBack": "Tere tulemast tagasi",
+    "email": "E-post",
+    "password": "Parool",
+    "login": "Logi sisse",
+    "signingIn": "Sisselogimine...",
+    "faq": "KKK"
+  },
+  "companyLinks": {
+    "about": "Meist",
+    "roadmap": "Teekaart",
+    "research": "Uuringud",
+    "caseStudies": "Juhtumiuuringud",
+    "contact": "Kontakt"
+  },
+  "platform": {
+    "metaTitle": "Platvorm",
+    "badge": "Platvorm",
+    "title": "Üks ühendatud platvorm linnaoperatsioonideks",
+    "description": "citylinks integreerib IoT-seadmed, GIS-andmed, omavalitsuse süsteemid ja operatiivsed töövood üheks pilveplatvormiks jälgimiseks ja koordineerimiseks.",
+    "architectureTitle": "Platvormi arhitektuur",
+    "architectureSubtitle": "Füüsilisest taristust operatiivse nähtavuseni.",
+    "layers": {
+      "sources": "Andmeallikad",
+      "integration": "citylinks integratsioonikiht",
+      "dataPlatform": "citylinks andmeplatvorm",
+      "cloud": "Pilve taristu",
+      "visualization": "Visualiseerimine / armatuurlaud / API-d",
+      "operations": "Linnaoperatsioonid"
+    },
+    "sourceItems": [
+      "IoT-andurid",
+      "Omavalitsuse süsteemid",
+      "GIS-allikad",
+      "Sõidukipargi süsteemid",
+      "Avalik taristu",
+      "Välised API-d"
+    ],
+    "features": {
+      "0": {
+        "title": "Andmeintegratsioon",
+        "description": "Ühenda olemasolevad omavalitsuse süsteemid, andurid ja välised andmeallikad ilma taristut asendamata."
+      },
+      "1": {
+        "title": "IoT ühenduvus",
+        "description": "Too seadmete telemeetria, andurite olekud ja lüüsi andmed ühele operatiivsele kihile."
+      },
+      "2": {
+        "title": "Tehisintellektivalmis arhitektuur",
+        "description": "Platvormi arhitektuur on loodud toetama tulevasi intelligentseid süsteeme — mitte praegust ML-funktsionaalsust."
+      },
+      "3": {
+        "title": "Turvalisus",
+        "description": "Rollipõhine juurdepääs, krüpteeritud side ja omavalitsuse kasutusele mõeldud taristu."
+      },
+      "4": {
+        "title": "Skaleeritavus",
+        "description": "Piirkondlikest pilootprojektidest linna ulatuses digitaalse taristuni avatud integratsioonimustritega."
+      }
+    },
+    "ctaTitle": "Vaata platvormi töös",
+    "ctaDescription": "Avasta armatuurlaua demo realistlike näidisandmetega.",
+    "ctaPrimary": "Armatuurlaua demo",
+    "ctaSecondary": "Broneeri demo"
+  },
+  "solutions": {
+    "metaTitle": "Lahendused",
+    "badge": "Lahendused",
+    "title": "Linnasüsteemid, üks digitaalne kiht",
+    "description": "citylinksi moodulid jäätmete, sõidukipargi, liikluse, keskkonna, turvalisuse ja kodanikuteenuste jaoks — igaüks loodud omavalitsuse operatsioonideks.",
+    "ctaTitle": "Leia oma linnale sobiv moodul",
+    "ctaPrimary": "Broneeri demo",
+    "ctaSecondary": "Kõik lahendused",
+    "items": {
+      "waste-management": {
+        "title": "Jäätmehaldus",
+        "description": "Nutikad prügikastid, kogumismarsruudid ja ülevoolu ennetamine.",
+        "longDescription": "Jälgi nutikaid prügikaste, optimeeri kogumismarsruute ja enneta ülevoolu kogu linnas.",
+        "capabilities": [
+          "Nutikad prügikastid",
+          "Kogumise optimeerimine",
+          "Sõidukipargi saatmine",
+          "Ülevoolu ennetamine"
+        ],
+        "visual": "Nutikad prügikastid linna kaardil kogumismarsruutide ja veokite asukohtadega.",
+        "ctaTitle": "Rakenda jäätmehaldus citylinksiga"
+      },
+      "fleet-management": {
+        "title": "Sõidukipargi haldus",
+        "description": "Sõidukite jälgimine, marsruutide optimeerimine ja sõidukipargi analüütika.",
+        "longDescription": "Jälgi omavalitsuse sõidukeid, optimeeri marsruute ja jälgi sõidukipargi toimivust reaalajas.",
+        "capabilities": [
+          "Sõidukite jälgimine",
+          "Marsruutide optimeerimine",
+          "Kütusesääst",
+          "Juhi analüütika"
+        ],
+        "visual": "Reaalajas linna kaart omavalitsuse sõidukite ja marsruutidega.",
+        "ctaTitle": "Rakenda sõidukipargi haldus citylinksiga"
+      },
+      "traffic-monitoring": {
+        "title": "Liikluse jälgimine",
+        "description": "Ummistuste jälgimine, soojuskaardid ja teeliikluse sündmused.",
+        "longDescription": "Jälgi ummistusi, visualiseeri liiklusmustreid ja jälgi teeliikluse sündmusi.",
+        "capabilities": [
+          "Ummistuste jälgimine",
+          "Liikluse soojuskaardid",
+          "Teeliikluse sündmused"
+        ],
+        "visual": "Animeeritud teevõrk soojuskaardi kihtidega.",
+        "ctaTitle": "Rakenda liikluse jälgimine citylinksiga"
+      },
+      "environmental-monitoring": {
+        "title": "Keskkonnaseire",
+        "description": "Ilm, õhukvaliteet, müra ja üleujutuse tuvastamine.",
+        "longDescription": "Jälgi ilma, õhukvaliteeti, mürataset ja üleujutuse ohtu linnaosades.",
+        "capabilities": [
+          "Ilm",
+          "Õhukvaliteet",
+          "Müra jälgimine",
+          "Üleujutuse tuvastamine"
+        ],
+        "visual": "Linna keskkonnakiht vahetatavate andmekihtidega.",
+        "ctaTitle": "Rakenda keskkonnaseire citylinksiga"
+      },
+      "public-safety": {
+        "title": "Avalik turvalisus",
+        "description": "Intsidentide nähtavus, hoiatused ja jälgimiskihid.",
+        "longDescription": "Jälgimine ja nähtavus intsidentide, hoiatuste ja turvalisusega seotud sündmuste jaoks.",
+        "capabilities": [
+          "Tulekahju tuvastamine",
+          "Suitsuhoiatused",
+          "Intsidentide aruanded"
+        ],
+        "visual": "Linna kaart hoiatusi ja intsidentide asukohti näitav.",
+        "ctaTitle": "Rakenda avalik turvalisus citylinksiga"
+      },
+      "citizen-services": {
+        "title": "Kodanikuteenused",
+        "description": "Aruanded, taotlused ja osakondade suunamine.",
+        "longDescription": "Suuna kodanike aruanded ja taotlused vastavatesse linnaosakondadesse.",
+        "capabilities": [
+          "Kodanike aruanded",
+          "Taotlused",
+          "Tagasiside"
+        ],
+        "visual": "Taotluse voog kodanikult osakonda koos staatuse jälgimisega.",
+        "ctaTitle": "Rakenda kodanikuteenused citylinksiga"
+      }
+    },
+    "detailBadge": "Lahendus",
+    "capabilitiesLabel": "Võimekused",
+    "visualConcept": "Visuaalne kontseptsioon"
+  },
+  "technology": {
+    "metaTitle": "Tehnoloogia",
+    "badge": "Tehnoloogia",
+    "title": "Taristu ühendatud linnadele",
+    "description": "citylinks on ehitatud IoT ühenduvusele, GIS integratsioonile, pilve taristule ja avatud API-dele — mitte tehisintellekti väidetele.",
+    "diagramsTitle": "Süsteemidiagrammid",
+    "diagramsSubtitle": "Tehniline arhitektuur linna andmetaristule.",
+    "diagrams": {
+      "0": {
+        "title": "IoT arhitektuur",
+        "layers": [
+          "Andurid",
+          "Lüüs / võrk",
+          "citylinks",
+          "Linna platvorm"
+        ],
+        "items": [
+          "Prügikastid",
+          "Ilm",
+          "Liiklus",
+          "Keskkond"
+        ]
+      },
+      "1": {
+        "title": "GIS integratsioon",
+        "layers": [
+          "Kaardiallikad",
+          "GIS kiht",
+          "Taristuobjektid",
+          "citylinks visualiseerimine"
+        ],
+        "items": [
+          "OpenStreetMap",
+          "Omavalitsuse GIS",
+          "Satelliit"
+        ]
+      },
+      "2": {
+        "title": "Avatud API",
+        "layers": [
+          "Välissüsteemid",
+          "citylinks avatud API",
+          "Omavalitsuse rakendused"
+        ],
+        "items": [
+          "ERP",
+          "Sõidukipark",
+          "Kodanike rakendused"
+        ]
+      },
+      "3": {
+        "title": "Servaarvutus",
+        "layers": [
+          "Andurid",
+          "Servaseade",
+          "Kohalik töötlemine",
+          "Pilv",
+          "citylinks"
+        ]
+      }
+    },
+    "features": {
+      "0": {
+        "title": "Pilveplatvorm",
+        "description": "Skaleeritav pilve taristu linna andmete vastuvõtuks, salvestamiseks ja visualiseerimiseks."
+      },
+      "1": {
+        "title": "Andmejärv",
+        "description": "Tsentraliseeritud linna andmehoidla, mis toetab mitut omavalitsuse süsteemi ja vormingut."
+      },
+      "2": {
+        "title": "Turvalisus",
+        "description": "Krüpteeritud side, juurdepääsukontrollid ja avaliku sektori nõuetele mõeldud taristu."
+      }
+    },
+    "ctaTitle": "Avasta tehnilised ressursid",
+    "ctaPrimary": "Uuringud",
+    "ctaSecondary": "Platvormi ülevaade"
+  },
+  "interactiveCity": {
+    "metaTitle": "Interaktiivne linn",
+    "title": "Interaktiivne linn",
+    "subtitle": "Live demo kihid — olekuvärvid, päev/öö ja seotud lahendused",
+    "exploreObjects": "Avasta objekte",
+    "legend": "Lohista pööramiseks • Kerimiseks suumi • Klõpsa objektidel",
+    "categories": {
+      "all": "Kõik",
+      "waste": "Jäätmed",
+      "fleet": "Sõidukipark",
+      "traffic": "Liiklus",
+      "environment": "Keskkond",
+      "safety": "Turvalisus",
+      "infrastructure": "Taristu"
+    },
+    "kinds": {
+      "building": "Peakontor",
+      "bin": "Nutiprügikast",
+      "truck": "Veok",
+      "intersection": "Valgusfoor",
+      "weather": "Ilmajaam",
+      "camera": "Kaamera",
+      "sensor": "Õhuandur"
+    },
+    "objects": {
+      "building": {
+        "label": "Peakontor",
+        "title": "Keskne omavalitsuse hoone",
+        "fields": {
+          "location": "Piirkond 1, plokk A",
+          "systems": "HVAC, turvalisus, teenused",
+          "infrastructure": "Vesi, elekter, võrk"
+        }
+      },
+      "bin_a": {
+        "label": "Nutikast A",
+        "title": "Nutikas prügikast WB-042",
+        "fields": {
+          "status": "78% täituvus",
+          "collection": "Planeeritud — marsruut A-12",
+          "location": "Parki tn & 3."
+        }
+      },
+      "bin_b": {
+        "label": "Nutikast B",
+        "title": "Nutikas prügikast WB-118",
+        "fields": {
+          "status": "96% — peagi täis",
+          "collection": "Prioriteetne kogumine",
+          "location": "Turu väljak"
+        }
+      },
+      "bin_c": {
+        "label": "Nutikast C",
+        "title": "Nutikas prügikast WB-007",
+        "fields": {
+          "status": "34% täituvus",
+          "collection": "Graafikus",
+          "location": "Jõe promenaad"
+        }
+      },
+      "truck_a": {
+        "label": "Veok FL-001",
+        "title": "Sõiduk FL-001",
+        "fields": {
+          "id": "FL-001",
+          "route": "Marsruut A-12",
+          "status": "Aktiivne — kogub"
+        }
+      },
+      "truck_b": {
+        "label": "Veok FL-014",
+        "title": "Sõiduk FL-014",
+        "fields": {
+          "id": "FL-014",
+          "route": "Depoos ootel",
+          "status": "Ootel — valmis"
+        }
+      },
+      "intersection_a": {
+        "label": "Ristmik A",
+        "title": "Peatänav & 5.",
+        "fields": {
+          "traffic": "Mõõdukas ummik",
+          "event": "Foori viivitus",
+          "flow": "Keskmine 27 km/h"
+        }
+      },
+      "intersection_b": {
+        "label": "Ristmik B",
+        "title": "Sadama tee & 2.",
+        "fields": {
+          "traffic": "Vaba",
+          "event": "Puudub",
+          "flow": "Keskmine 41 km/h"
+        }
+      },
+      "weather": {
+        "label": "Ilmajaam",
+        "title": "Jaam ENV-003",
+        "fields": {
+          "temperature": "18°C",
+          "humidity": "62%",
+          "airQuality": "Hea (AQI 42)"
+        }
+      },
+      "camera": {
+        "label": "Turvakaamera",
+        "title": "Kaamera SAF-09",
+        "fields": {
+          "status": "Alert — suitsu signatuur",
+          "coverage": "Väljaku põhi",
+          "link": "Avaliku turvalisuse moodul"
+        }
+      },
+      "air_sensor": {
+        "label": "Õhuandur",
+        "title": "Andur AIR-221",
+        "fields": {
+          "pm25": "38 µg/m³",
+          "trend": "Tõusev",
+          "zone": "Tööstusserv"
+        }
+      }
+    },
+    "fieldLabels": {
+      "location": "Asukoht",
+      "systems": "Süsteemid",
+      "infrastructure": "Taristu",
+      "status": "Olek",
+      "collection": "Kogumine",
+      "id": "Sõiduki ID",
+      "route": "Marsruut",
+      "traffic": "Liiklus",
+      "event": "Sündmus",
+      "flow": "Voog",
+      "temperature": "Temperatuur",
+      "humidity": "Niiskus",
+      "airQuality": "Õhukvaliteet",
+      "coverage": "Kate",
+      "link": "Moodul",
+      "pm25": "PM2.5",
+      "trend": "Trend",
+      "zone": "Tsoon"
+    },
+    "emptyCategory": "Selles kihis objekte pole.",
+    "ctaSolution": "Lahendus",
+    "ctaOps": "Operatsioonid",
+    "openPanel": "Näita üksikasju",
+    "closePanel": "Sulge üksikasjad",
+    "dayMode": "Päev",
+    "nightMode": "Öö",
+    "legendTitle": "Legend",
+    "statuses": {
+      "ok": "OK",
+      "warning": "Hoiatus",
+      "critical": "Kriitiline",
+      "active": "Aktiivne"
+    },
+    "ticker": {
+      "live": "Live demo",
+      "bins": "Prügi online",
+      "alerts": "Kriitilised",
+      "fleet": "Park",
+      "traffic": "Km/h kesk",
+      "aqi": "AQI"
+    }
+  },
+  "industries": {
+    "metaTitle": "Tööstused",
+    "badge": "Tööstused",
+    "title": "Loodud linnaorganisatsioonidele",
+    "description": "citylinks toetab omavalitsusi, nutikate linnade programme, uurimisasutusi, kommunaalteenuseid ja taristupartnereid.",
+    "challenge": "Väljakutse",
+    "help": "Kuidas citylinks aitab",
+    "items": {
+      "0": {
+        "title": "Omavalitsused",
+        "challenge": "Killustunud süsteemid ja piiratud operatiivne nähtavus osakondade vahel.",
+        "help": "Ühendatud platvorm, mis ühendab jäätmeid, sõidukiparki, liiklust ja kodanikuteenuseid.",
+        "modules": [
+          "Jäätmed",
+          "Sõidukipark",
+          "GIS",
+          "Kodanikuteenused"
+        ]
+      },
+      "1": {
+        "title": "Nutikad linnad",
+        "challenge": "IoT-võrkude, GIS-andmete ja operatiivsete süsteemide integreerimine mastaabis.",
+        "help": "Avatud integratsiooni arhitektuur linna ulatuses digitaalse taristu jaoks.",
+        "modules": [
+          "IoT",
+          "GIS",
+          "Armatuurlauad",
+          "API-d"
+        ]
+      },
+      "2": {
+        "title": "Ülikoolid",
+        "challenge": "Uurimis- ja pilootprojektid vajavad realistlikke linna andmeplatvorme.",
+        "help": "Demo keskkond ja uurimisressursid linna tehnoloogia uuringuteks.",
+        "modules": [
+          "Uuringud",
+          "Avatud andmed",
+          "Demoplatvorm"
+        ]
+      },
+      "3": {
+        "title": "Uurimiskeskused",
+        "challenge": "Juurdepääs koostalitlusvõimelisele linna andmetaristule uuringuteks.",
+        "help": "Tehnilised ressursid, standardite dokumentatsioon ja uurimissuunad.",
+        "modules": [
+          "Uuringud",
+          "Standardid",
+          "Andmekogumid"
+        ]
+      },
+      "4": {
+        "title": "Kommunaalteenused",
+        "challenge": "Taristuvarade jälgimine geograafilistes piirkondades.",
+        "help": "GIS-integreeritud jälgimine kommunaalvõrkude ja teeninduspiirkondade jaoks.",
+        "modules": [
+          "GIS",
+          "Jälgimine",
+          "Taristu"
+        ]
+      },
+      "5": {
+        "title": "Jäätmeettevõtted",
+        "challenge": "Kogumismarsruutide optimeerimine ja prügikastide tasemel nähtavus.",
+        "help": "Nutikate prügikastide jälgimine, marsruutide optimeerimine ja sõidukipargi koordineerimine.",
+        "modules": [
+          "Jäätmed",
+          "Sõidukipark",
+          "Marsruutide optimeerimine"
+        ]
+      }
+    },
+    "ctaTitle": "Arutle oma organisatsiooni vajaduste üle",
+    "ctaPrimary": "Võta meiega ühendust",
+    "ctaSecondary": "Vaata uuringuid"
+  },
+  "roadmap": {
+    "metaTitle": "Teekaart",
+    "badge": "Teekaart",
+    "title": "Ühendatud linna taristu ehitamine",
+    "description": "Meie toote areng tänasest ühendatud taristust homsete uurimissuundadeni.",
+    "milestones": {
+      "0": {
+        "year": "2026",
+        "title": "Veebisait",
+        "description": "Avalik platvormi käivitamine ja toote positsioneerimine.",
+        "status": "current"
+      },
+      "1": {
+        "year": "2026",
+        "title": "Prototüüp",
+        "description": "Esikülje platvormi prototüüp ja armatuurlaua demo.",
+        "status": "current"
+      },
+      "2": {
+        "year": "2026–2027",
+        "title": "Omavalitsuse piloot",
+        "description": "Esimese omavalitsuse pilootprogrammi kasutuselevõtt.",
+        "status": "next"
+      },
+      "3": {
+        "year": "2027",
+        "title": "Esimene nutikas linn",
+        "description": "Linna ulatuses digitaalse taristu kasutuselevõtt.",
+        "status": "future"
+      },
+      "4": {
+        "year": "Tulevik",
+        "title": "Tehisintellekti platvorm",
+        "description": "Intelligentsed süsteemid ühendatud taristul.",
+        "status": "research"
+      },
+      "5": {
+        "year": "Tulevik",
+        "title": "Linna baasmudel",
+        "description": "Uurimissuund linna ulatuses linna intelligentsuse jaoks.",
+        "status": "research"
+      }
+    },
+    "statusLabels": {
+      "current": "Praegune",
+      "next": "Järgmine",
+      "future": "Tulevik",
+      "research": "Uurimissuund"
+    },
+    "phases": {
+      "0": {
+        "label": "Täna",
+        "description": "IoT, GIS, pilveplatvorm, jälgimine, armatuurlauad, andmeintegratsioon."
+      },
+      "1": {
+        "label": "Järgmine",
+        "description": "Laiendatud kasutuselevõtud, rohkem integratsioone, linna ulatuses digitaalne taristu."
+      },
+      "2": {
+        "label": "Tuleviku uuringud",
+        "description": "Linna intelligentsus, linna simulatsioon, baasmudelid — ainult uurimissuunad."
+      }
+    },
+    "ctaTitle": "Liitu meie teekonnaga",
+    "ctaPrimary": "Kontakt",
+    "ctaSecondary": "citylinksist"
+  },
+  "caseStudies": {
+    "metaTitle": "Juhtumiuuringud",
+    "badge": "Juhtumiuuringud",
+    "title": "Päris linnad. Päris mõju.",
+    "description": "citylinksi juhtumiuuringud dokumenteerivad tulevasi omavalitsuse kasutuselevõtte, pilootprogramme ja taristuprojekte.",
+    "disclaimer": "Me ei avalda juhtumiuuringuid enne, kui tegelikud kasutuselevõtted eksisteerivad. Siin ei esindata ühtegi klienti ega omavalitsuse lepingut.",
+    "categories": [
+      "Omavalitsuse piloot",
+      "Jäätmehaldus",
+      "Liikuvus",
+      "Keskkond",
+      "Taristu"
+    ],
+    "ctaTitle": "Huvitatud pilootprogrammist?",
+    "ctaPrimary": "Võta meiega ühendust"
+  },
+  "research": {
+    "metaTitle": "Uuringud",
+    "badge": "Uuringud",
+    "title": "Tuleviku linnade taristu uurimine",
+    "description": "citylinks ehitab mitte ainult tarkvara, vaid ka teadmisi ja taristut linna tehnoloogia ümber.",
+    "challengesTitle": "Linna väljakutsed",
+    "challengesSubtitle": "Teemad, mida uurime nutikate linnade uuringutes.",
+    "challenges": [
+      "Linna kasv",
+      "Taristu keerukus",
+      "Jäätmehaldus",
+      "Liikuvus",
+      "Kliimakindlus",
+      "Keskkonnaseire",
+      "Andmete killustumine",
+      "Linna koostalitlusvõime"
+    ],
+    "datasetsTitle": "Avatud andmekogumid",
+    "datasetsSubtitle": "Uurimisteegi liides — ainult avalike ressursside kohatäited.",
+    "datasetFilters": [
+      "Liikuvus",
+      "Jäätmed",
+      "Keskkond",
+      "Taristu",
+      "GIS",
+      "Rahvastik",
+      "Linnaplaneerimine"
+    ],
+    "datasetsPlaceholder": "Avalike andmekogumite viited loetletakse siin. Ühtegi omandatud andmekogumit ei väideta.",
+    "whitepapersTitle": "Valged raamatud",
+    "whitepapersSubtitle": "Tulevased citylinksi uurimisväljaanded.",
+    "whitepapersPlaceholder": "Uurimisartiklite paigutused tulevaste väljaannete jaoks ette valmistatud.",
+    "standardsTitle": "Avatud standardid",
+    "standardsSubtitle": "Miks koostalitlusvõime on linnade jaoks oluline.",
+    "standards": [
+      "Avatud API-d",
+      "GIS standardid",
+      "IoT protokollid",
+      "Linna andmete koostalitlusvõime",
+      "Avatud andmed"
+    ],
+    "standardsDesc": "Standardid ja protokollid ühendatud linna taristule.",
+    "futureTitle": "Tuleviku uuringud",
+    "futureSubtitle": "Uurimissuunad — mitte praegused tootevõimekused.",
+    "futureTopics": [
+      "Linna digitaalsed kaksikud",
+      "Linna ulatuses simulatsioon",
+      "Linna andmetaristu",
+      "Ennustav taristu",
+      "Linna baasmudelid",
+      "Autonoomsed omavalitsuse süsteemid"
+    ],
+    "linkTech": "Vaata tehnilisi ressursse →",
+    "linkStandards": "Avasta standardeid →",
+    "ctaTitle": "Teosta koostööd linna uurimises",
+    "ctaPrimary": "Uurimispäring"
+  },
+  "about": {
+    "metaTitle": "Meist",
+    "badge": "Meist",
+    "title": "Linnade digitaalse taristu ehitamine",
+    "description": "citylinks ühendab linnasüsteemid üheks platvormiks — aidates linnadel mõista ja hallata üha keerukamat taristut.",
+    "missionTitle": "Meie missioon",
+    "mission": "Luua tehnoloogia, mis aitab linnadel mõista ja hallata üha keerukamat taristut.",
+    "visionTitle": "Meie visioon",
+    "vision": "Tulevik, kus linnad toimivad ühendatud, koostalitlusvõimelise digitaalse taristu kaudu.",
+    "whyTitle": "Miks citylinks",
+    "whySubtitle": "Võimalus linna andmetes.",
+    "whyText": "Linnad genereerivad tohutul hulgal andmeid taristust, anduritest ja omavalitsuse süsteemidest. Kuid need süsteemid jäävad sageli killustunuks. citylinks püüab need ühendada üheks digitaalseks kihiks — muutes linna nähtavaks ühe operatiivse süsteemina.",
+    "teamTitle": "Meeskond",
+    "teamSubtitle": "Meeskonna teave lisatakse ettevõtte kasvades.",
+    "partnersTitle": "Partnerid",
+    "partnersSubtitle": "Partnerluse arhitektuur — ühtegi partnerlust ei väideta.",
+    "partnersPlaceholder": "Partnerite logod ja suhted ilmuvad siia, kui need on loodud.",
+    "ctaTitle": "Loe citylinksist rohkem",
+    "ctaPrimary": "Kontakt",
+    "ctaSecondary": "Uuringud"
+  },
+  "contact": {
+    "metaTitle": "Kontakt",
+    "badge": "Kontakt",
+    "title": "Võta citylinksiga ühendust",
+    "description": "Broneeri demo, arutle partnerluste, uurimiskoostöö või üldiste päringute üle.",
+    "emailLabel": "E-post",
+    "emailNote": "Eelistate e-posti? Kirjutage meile otse:",
+    "inquiryTitle": "Päringu tüübid",
+    "inquiries": [
+      "Broneeri demo — omavalitsuse platvormi tutvustus",
+      "Omavalitsus — linnaoperatsioonid ja piloodid",
+      "Partnerlus — integratsioon ja ühine tarnimine",
+      "Investor — ettevõtte ja toote visioon",
+      "Uuringud — linna tehnoloogia koostöö",
+      "Üldine päring — muud küsimused"
+    ],
+    "form": {
+      "name": "Nimi",
+      "organization": "Organisatsioon",
+      "role": "Roll",
+      "email": "E-post",
+      "country": "Riik",
+      "inquiryType": "Päringu tüüp",
+      "message": "Sõnum",
+      "orgType": "Organisatsiooni tüüp",
+      "cityRegion": "Linn / piirkond",
+      "types": [
+        "Broneeri demo",
+        "Omavalitsus",
+        "Partnerlus",
+        "Investor",
+        "Uuringud",
+        "Üldine päring"
+      ]
+    }
+  },
+  "faq": {
+    "metaTitle": "KKK",
+    "badge": "KKK",
+    "title": "Korduma kippuvad küsimused",
+    "description": "Levinud küsimused citylinksi ja platvormi kohta.",
+    "items": {
+      "0": {
+        "q": "Mis on citylinks?",
+        "a": "citylinks on ühendatud digitaalne platvorm, mis ühendab linna taristu, IoT-seadmed, GIS-andmed ja omavalitsuse operatiivsed süsteemid üheks kihiks jälgimiseks ja koordineerimiseks."
+      },
+      "1": {
+        "q": "Kuidas citylinks töötab?",
+        "a": "citylinks ühendab olemasolevad süsteemid ja andurid, kogub linna andmed ühele platvormile, visualiseerib operatsioone kaartide ja armatuurlaudade kaudu ning toetab koordineeritud linna teenuseid."
+      },
+      "2": {
+        "q": "Kellele on citylinks loodud?",
+        "a": "Omavalitsuste valitsustele, nutikate linnade organisatsioonidele, uurimisasutustele, kommunaalteenustele, taristuettevõtetele ja linna tehnoloogia partneritele."
+      },
+      "3": {
+        "q": "Kas linnad vajavad uusi andureid?",
+        "a": "Mitte tingimata. citylinks on loodud integreeruma olemasoleva taristu ja IoT-seadmetega, kui need on saadaval."
+      },
+      "4": {
+        "q": "Kas citylinks saab integreeruda olemasoleva taristuga?",
+        "a": "Jah. Avatud integratsiooni arhitektuur on põhiline disainipõhimõte — süsteemide ühendamine ilma täieliku asendamiseta."
+      },
+      "5": {
+        "q": "Kas citylinks toetab GIS-i?",
+        "a": "Jah. GIS integratsioon on citylinksi keskmes — kaardikihid, taristuobjektid ja ruumiline visualiseerimine."
+      },
+      "6": {
+        "q": "Kas citylinks saab ühenduda IoT-seadmetega?",
+        "a": "Jah. IoT ühenduvus on põhivõimekus — andurid, lüüsad ja seadmete telemeetria."
+      },
+      "7": {
+        "q": "Kas citylinks on pilvepõhine?",
+        "a": "Platvormi arhitektuur on pilvepõhine, loodud skaleeritavate omavalitsuse kasutuselevõtete jaoks."
+      },
+      "8": {
+        "q": "Kas ülikoolid saavad citylinksi kasutada?",
+        "a": "Jah. citylinks toetab uurimisasutusi demo keskkondade ja tehniliste ressurssidega."
+      },
+      "9": {
+        "q": "Kas citylinks on praegu saadaval?",
+        "a": "citylinks on varases arendusfaasis. Veebisait ja armatuurlaua demo esindavad prototüüpi — võtke meiega ühendust pilootide arutamiseks."
+      }
+    }
+  },
+  "privacy": {
+    "metaTitle": "Privaatsuspoliitika",
+    "badge": "Juriidiline",
+    "title": "Privaatsuspoliitika",
+    "description": "Kuidas citylinks veebisaidi ja kontakti andmeid käsitleb.",
+    "sections": {
+      "0": {
+        "title": "Andmete kogumine",
+        "content": "citylinks võib koguda teavet, mida esitate kontaktivormide, demopäringute ja veebisaidi interaktsioonide kaudu."
+      },
+      "1": {
+        "title": "Veebisaidi analüütika",
+        "content": "Võime kasutada analüütikatööriistu veebisaidi kasutuse mõistmiseks. Analüütikaandmed on koondatud ja ei tuvasta üksikisikuid."
+      },
+      "2": {
+        "title": "Kontaktandmed",
+        "content": "Kontaktivormide kaudu esitatud teavet kasutatakse päringutele vastamiseks ja citylinksi teenuste arutamiseks."
+      },
+      "3": {
+        "title": "Küpsised",
+        "content": "See veebisait võib kasutada küpsiseid funktsionaalsuse ja analüütika jaoks. Saate küpsiste eelistusi hallata oma brauseris."
+      },
+      "4": {
+        "title": "Andmete säilitamine",
+        "content": "Kontakti- ja päringuandmeid säilitatakse nii kaua, kui on vaja vastata ja pidada äriregistreid."
+      },
+      "5": {
+        "title": "Kasutajaõigused",
+        "content": "Võite taotleda juurdepääsu isikuandmetele või nende kustutamist, võttes ühendust citylinksiga."
+      },
+      "6": {
+        "title": "Andmekaitse",
+        "content": "citylinks kavatseb järgida kohaldatavaid andmekaitse nõudeid. Juriidiline tekst tuleks enne tootmist üle vaadata."
+      },
+      "7": {
+        "title": "Kolmandate osapoolte teenused",
+        "content": "Veebisait võib kasutada kolmandate osapoolte teenuseid majutamiseks, analüütikaks ja suhtluseks."
+      },
+      "8": {
+        "title": "GDPR",
+        "content": "citylinks kavatseb järgida kohaldatavaid GDPR nõudeid EL-i külastajatele. Ametlik vastavus pole veel tagatud."
+      },
+      "9": {
+        "title": "Kontakt",
+        "content": "Privaatsusküsimuste korral võtke citylinksiga ühendust kontaktilehe kaudu."
+      }
+    }
+  },
+  "terms": {
+    "metaTitle": "Kasutustingimused",
+    "badge": "Juriidiline",
+    "title": "Kasutustingimused",
+    "description": "citylinksi veebisaidi ja demo keskkonna kasutust reguleerivad tingimused.",
+    "sections": {
+      "0": {
+        "title": "Veebisaidi kasutamine",
+        "content": "See veebisait on esitatud citylinksi kohta teabe eesmärgil. Sisu võib muutuda ilma ette teatamata."
+      },
+      "1": {
+        "title": "Platvormi juurdepääs",
+        "content": "citylinksi platvormi teenustele juurdepääs nõuab eraldi lepingut. Demo keskkond on ainult hindamiseks."
+      },
+      "2": {
+        "title": "Demo keskkond",
+        "content": "Armatuurlaua demo kuvab ainult näidisandmeid. Tegelikke linna süsteeme, autentimist ega tootmisteenuseid ei pakuta."
+      },
+      "3": {
+        "title": "Intellektuaalomand",
+        "content": "citylinksi bränd, disain ja sisu on kaitstud. Volitamata reprodutseerimine on keelatud."
+      },
+      "4": {
+        "title": "Kasutaja kohustused",
+        "content": "Kasutajad ei tohi veebisaiti kuritarvitada, proovida volitamata juurdepääsu ega esitada valeandmeid."
+      },
+      "5": {
+        "title": "Piirangud",
+        "content": "citylinks pakub seda veebisaiti ja demot nii nagu on. Saadavuse ega täpsuse kohta garantiisid ei anta."
+      },
+      "6": {
+        "title": "Kolmandate osapoolte teenused",
+        "content": "Veebisait võib linkida või integreerida kolmandate osapoolte teenuseid, mida reguleerivad nende enda tingimused."
+      },
+      "7": {
+        "title": "Muudatused",
+        "content": "Neid tingimusi võidakse uuendada. Jätkuv kasutamine tähendab muudetud tingimuste aktsepteerimist."
+      },
+      "8": {
+        "title": "Kontakt",
+        "content": "Nende tingimuste kohta saab küsida kontaktilehe kaudu."
+      }
+    }
+  },
+  "login": {
+    "metaTitle": "Sisselogimine"
+  },
+  "dashboard": {
+    "metaTitle": "Armatuurlaua demo",
+    "overview": "Ülevaade",
+    "cityMap": "Linna kaart",
+    "waste": "Jäätmed",
+    "fleet": "Sõidukipark",
+    "traffic": "Liiklus",
+    "environment": "Keskkond",
+    "publicSafety": "Avalik turvalisus",
+    "citizenServices": "Kodanikuteenused",
+    "devices": "Seadmed",
+    "analytics": "Analüütika",
+    "cityOverview": "Linna ülevaade",
+    "cityStatus": "Linna olek",
+    "connectedDevices": "Ühendatud seadmed",
+    "activeAlerts": "Aktiivsed hoiatused",
+    "fleetActive": "Aktiivne sõidukipark",
+    "recentAlerts": "Hiljutised hoiatused",
+    "demoMap": "Demo kaart — näidisandmed",
+    "wasteManagement": "Jäätmehaldus",
+    "capacity": "Mahutavus",
+    "congestion": "Ummistus",
+    "activeEvents": "Aktiivsed sündmused",
+    "avgSpeed": "Keskm. kiirus",
+    "temperature": "Temperatuur",
+    "humidity": "Niiskus",
+    "airQuality": "Õhukvaliteet",
+    "noise": "Müra",
+    "flood": "Üleujutus",
+    "placeholders": {
+      "public-safety": "Intsidentide jälgimine ja hoiatusnähtavus — demoandmed.",
+      "citizen-services": "Kodanike taotluste suunamine ja staatuse jälgimine — demoandmed.",
+      "devices": "Ühendatud seadmete inventuur ja tervise olek — demoandmed.",
+      "analytics": "Operatiivne analüütika ja trendide visualiseerimine — demoandmed."
+    },
+    "demoCity": "Demo linn"
+  }
+}

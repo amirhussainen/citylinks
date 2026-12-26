@@ -1,0 +1,873 @@
+{
+  "common": {
+    "comingSoon": "Yakında",
+    "demoData": "Demo Verisi",
+    "demoVisualization": "Demo görselleştirme",
+    "explore": "Keşfet →",
+    "placeholder": "Gelecek içerik için yer tutucu",
+    "teamMember": "Ekip Üyesi",
+    "sendRequest": "İstek Gönder",
+    "sending": "Gönderiliyor...",
+    "sendFailed": "İstek gönderilemedi. Lütfen info@citylinks.ir adresine yazın veya tekrar deneyin.",
+    "requestReceived": "İstek alındı",
+    "requestReceivedDesc": "citylinks ile iletişime geçtiğiniz için teşekkürler. Bir iş günü içinde yanıt vereceğiz.",
+    "exitDemo": "← Demodan Çık",
+    "exit": "Çıkış",
+    "allDataDemo": "Tüm veriler demo/örnek",
+    "demoEnvironment": "Demo Ortamı",
+    "prototypeLogin": "Prototip Giriş",
+    "demoAuthNote": "Demo kimlik doğrulama — herhangi bir kimlik bilgisi panoya girer.",
+    "forgotPassword": "Şifremi unuttum",
+    "welcomeBack": "Tekrar hoş geldiniz",
+    "email": "E-posta",
+    "password": "Şifre",
+    "login": "Giriş",
+    "signingIn": "Giriş yapılıyor...",
+    "faq": "SSS"
+  },
+  "companyLinks": {
+    "about": "Hakkımızda",
+    "roadmap": "Yol Haritası",
+    "research": "Araştırma",
+    "caseStudies": "Vaka Çalışmaları",
+    "contact": "İletişim"
+  },
+  "platform": {
+    "metaTitle": "Platform",
+    "badge": "Platform",
+    "title": "Şehir operasyonları için tek bağlı platform",
+    "description": "citylinks; IoT cihazlarını, GIS verilerini, belediye sistemlerini ve operasyonel iş akışlarını izleme ve koordinasyon için birleşik bir bulut platformunda entegre eder.",
+    "architectureTitle": "Platform Mimarisi",
+    "architectureSubtitle": "Fiziksel altyapıdan operasyonel görünürlüğe.",
+    "layers": {
+      "sources": "Veri Kaynakları",
+      "integration": "citylinks Entegrasyon Katmanı",
+      "dataPlatform": "citylinks Veri Platformu",
+      "cloud": "Bulut Altyapısı",
+      "visualization": "Görselleştirme / Pano / API'ler",
+      "operations": "Şehir Operasyonları"
+    },
+    "sourceItems": [
+      "IoT Sensörleri",
+      "Belediye Sistemleri",
+      "GIS Kaynakları",
+      "Filo Sistemleri",
+      "Kamusal Altyapı",
+      "Harici API'ler"
+    ],
+    "features": {
+      "0": {
+        "title": "Veri Entegrasyonu",
+        "description": "Mevcut belediye sistemlerini, sensörleri ve harici veri kaynaklarını altyapıyı değiştirmeden bağlayın."
+      },
+      "1": {
+        "title": "IoT Bağlantısı",
+        "description": "Cihaz telemetrisini, sensör durumlarını ve ağ geçidi verilerini birleşik bir operasyonel katmana getirin."
+      },
+      "2": {
+        "title": "Yapay zekaya hazır mimari",
+        "description": "Platform mimarisi gelecekteki akıllı sistemleri desteklemek için tasarlanmıştır — mevcut ML işlevselliği değil."
+      },
+      "3": {
+        "title": "Güvenlik",
+        "description": "Rol tabanlı erişim, şifreli iletişim ve belediye kurulumları için tasarlanmış altyapı."
+      },
+      "4": {
+        "title": "Ölçeklenebilirlik",
+        "description": "Bölge pilotlarından açık entegrasyon desenleriyle şehir geneli dijital altyapıya."
+      }
+    },
+    "ctaTitle": "Platformu iş başında görün",
+    "ctaDescription": "Gerçekçi örnek verilerle pano demosunu keşfedin.",
+    "ctaPrimary": "Pano Demosu",
+    "ctaSecondary": "Demo Rezervasyonu"
+  },
+  "solutions": {
+    "metaTitle": "Çözümler",
+    "badge": "Çözümler",
+    "title": "Kentsel sistemler, tek dijital katman",
+    "description": "Atık, filo, trafik, çevre, güvenlik ve vatandaş hizmetleri için citylinks modülleri — her biri belediye operasyonları için tasarlanmıştır.",
+    "ctaTitle": "Şehriniz için doğru modülü bulun",
+    "ctaPrimary": "Demo Rezervasyonu",
+    "ctaSecondary": "Tüm Çözümler",
+    "items": {
+      "waste-management": {
+        "title": "Atık Yönetimi",
+        "description": "Akıllı konteynerler, toplama rotaları ve taşma önleme.",
+        "longDescription": "Akıllı konteynerleri izleyin, toplama rotalarını optimize edin ve şehir genelinde taşmayı önleyin.",
+        "capabilities": [
+          "Akıllı Konteynerler",
+          "Toplama Optimizasyonu",
+          "Filo Sevkıyatı",
+          "Taşma Önleme"
+        ],
+        "visual": "Toplama rotaları ve kamyon konumlarıyla şehir haritasında akıllı konteynerler.",
+        "ctaTitle": "citylinks ile Atık Yönetimini Devreye Alın"
+      },
+      "fleet-management": {
+        "title": "Filo Yönetimi",
+        "description": "Araç takibi, rota optimizasyonu ve filo analitiği.",
+        "longDescription": "Belediye araçlarını takip edin, rotaları optimize edin ve filo performansını gerçek zamanlı izleyin.",
+        "capabilities": [
+          "Araç Takibi",
+          "Rota Optimizasyonu",
+          "Yakıt Verimliliği",
+          "Sürücü Analitiği"
+        ],
+        "visual": "Belediye araçları ve rota yollarıyla gerçek zamanlı şehir haritası.",
+        "ctaTitle": "citylinks ile Filo Yönetimini Devreye Alın"
+      },
+      "traffic-monitoring": {
+        "title": "Trafik İzleme",
+        "description": "Tıkanıklık izleme, ısı haritaları ve yol olayları.",
+        "longDescription": "Tıkanıklığı izleyin, trafik kalıplarını görselleştirin ve yol olaylarını takip edin.",
+        "capabilities": [
+          "Tıkanıklık İzleme",
+          "Trafik Isı Haritaları",
+          "Yol Olayları"
+        ],
+        "visual": "Isı haritası katmanlarıyla animasyonlu yol ağı.",
+        "ctaTitle": "citylinks ile Trafik İzlemeyi Devreye Alın"
+      },
+      "environmental-monitoring": {
+        "title": "Çevresel İzleme",
+        "description": "Hava durumu, hava kalitesi, gürültü ve sel tespiti.",
+        "longDescription": "Kentsel bölgelerde hava durumunu, hava kalitesini, gürültü seviyelerini ve sel riskini takip edin.",
+        "capabilities": [
+          "Hava Durumu",
+          "Hava Kalitesi",
+          "Gürültü İzleme",
+          "Sel Tespiti"
+        ],
+        "visual": "Değiştirilebilir veri katmanlarıyla şehir çevre katmanı.",
+        "ctaTitle": "citylinks ile Çevresel İzlemeyi Devreye Alın"
+      },
+      "public-safety": {
+        "title": "Kamusal Güvenlik",
+        "description": "Olay görünürlüğü, uyarılar ve izleme katmanları.",
+        "longDescription": "Olaylar, uyarılar ve güvenlikle ilgili olaylar için izleme ve görünürlük.",
+        "capabilities": [
+          "Yangın Tespiti",
+          "Duman Uyarıları",
+          "Olay Raporları"
+        ],
+        "visual": "Uyarıları ve olay konumlarını gösteren şehir haritası.",
+        "ctaTitle": "citylinks ile Kamusal Güvenliği Devreye Alın"
+      },
+      "citizen-services": {
+        "title": "Vatandaş Hizmetleri",
+        "description": "Raporlar, talepler ve birim yönlendirme.",
+        "longDescription": "Vatandaş raporlarını ve taleplerini ilgili belediye birimlerine yönlendirin.",
+        "capabilities": [
+          "Vatandaş Raporları",
+          "Talepler",
+          "Geri Bildirim"
+        ],
+        "visual": "Durum takibiyle vatandaştan birime talep akışı.",
+        "ctaTitle": "citylinks ile Vatandaş Hizmetlerini Devreye Alın"
+      }
+    },
+    "detailBadge": "Çözüm",
+    "capabilitiesLabel": "Yetenekler",
+    "visualConcept": "Görsel Kavram"
+  },
+  "technology": {
+    "metaTitle": "Teknoloji",
+    "badge": "Teknoloji",
+    "title": "Bağlı şehirler için altyapı",
+    "description": "citylinks; IoT bağlantısı, GIS entegrasyonu, bulut altyapısı ve açık API'ler üzerine kuruludur — yapay zeka iddiaları değil.",
+    "diagramsTitle": "Sistem Diyagramları",
+    "diagramsSubtitle": "Kentsel veri altyapısı için teknik mimari.",
+    "diagrams": {
+      "0": {
+        "title": "IoT Mimarisi",
+        "layers": [
+          "Sensörler",
+          "Ağ Geçidi / Ağ",
+          "citylinks",
+          "Şehir Platformu"
+        ],
+        "items": [
+          "Konteynerler",
+          "Hava Durumu",
+          "Trafik",
+          "Çevre"
+        ]
+      },
+      "1": {
+        "title": "GIS Entegrasyonu",
+        "layers": [
+          "Harita Kaynakları",
+          "GIS Katmanı",
+          "Altyapı Nesneleri",
+          "citylinks Görselleştirme"
+        ],
+        "items": [
+          "OpenStreetMap",
+          "Belediye GIS",
+          "Uydu"
+        ]
+      },
+      "2": {
+        "title": "Açık API",
+        "layers": [
+          "Harici Sistemler",
+          "citylinks Açık API",
+          "Belediye Uygulamaları"
+        ],
+        "items": [
+          "ERP",
+          "Filo",
+          "Vatandaş Uygulamaları"
+        ]
+      },
+      "3": {
+        "title": "Uç Bilişim",
+        "layers": [
+          "Sensörler",
+          "Uç Cihaz",
+          "Yerel İşleme",
+          "Bulut",
+          "citylinks"
+        ]
+      }
+    },
+    "features": {
+      "0": {
+        "title": "Bulut Platformu",
+        "description": "Kentsel veri alımı, depolama ve görselleştirme için ölçeklenebilir bulut altyapısı."
+      },
+      "1": {
+        "title": "Veri Gölü",
+        "description": "Birden fazla belediye sistemi ve formatını destekleyen merkezi kentsel veri deposu."
+      },
+      "2": {
+        "title": "Güvenlik",
+        "description": "Şifreli iletişim, erişim kontrolleri ve kamu sektörü gereksinimleri için tasarlanmış altyapı."
+      }
+    },
+    "ctaTitle": "Teknik kaynakları keşfedin",
+    "ctaPrimary": "Araştırma",
+    "ctaSecondary": "Platform Genel Bakış"
+  },
+  "interactiveCity": {
+    "metaTitle": "Etkileşimli Şehir",
+    "title": "Etkileşimli Şehir",
+    "subtitle": "Canlı demo katmanları — durum renkleri, gündüz/gece ve ilgili çözümler",
+    "exploreObjects": "Nesneleri keşfet",
+    "legend": "Döndürmek için sürükleyin • Yakınlaştırın • Varlıklara tıklayın",
+    "categories": {
+      "all": "Tümü",
+      "waste": "Atık",
+      "fleet": "Filo",
+      "traffic": "Trafik",
+      "environment": "Çevre",
+      "safety": "Güvenlik",
+      "infrastructure": "Altyapı"
+    },
+    "kinds": {
+      "building": "Merkez",
+      "bin": "Akıllı kutu",
+      "truck": "Kamyon",
+      "intersection": "Trafik ışığı",
+      "weather": "Hava istasyonu",
+      "camera": "Kamera",
+      "sensor": "Hava sensörü"
+    },
+    "objects": {
+      "building": {
+        "label": "Merkez Bina",
+        "title": "Merkez Belediye Binası",
+        "fields": {
+          "location": "Bölge 1, Blok A",
+          "systems": "HVAC, Güvenlik, Hizmetler",
+          "infrastructure": "Su, Elektrik, Ağ"
+        }
+      },
+      "bin_a": {
+        "label": "Akıllı Konteyner A",
+        "title": "Akıllı Konteyner WB-042",
+        "fields": {
+          "status": "%78 doluluk",
+          "collection": "Planlandı — Rota A-12",
+          "location": "Park Cad. & 3."
+        }
+      },
+      "bin_b": {
+        "label": "Akıllı Konteyner B",
+        "title": "Akıllı Konteyner WB-118",
+        "fields": {
+          "status": "%96 — yakında dolu",
+          "collection": "Öncelikli toplama",
+          "location": "Pazar Meydanı"
+        }
+      },
+      "bin_c": {
+        "label": "Akıllı Konteyner C",
+        "title": "Akıllı Konteyner WB-007",
+        "fields": {
+          "status": "%34 doluluk",
+          "collection": "Programda",
+          "location": "Nehir yürüyüş yolu"
+        }
+      },
+      "truck_a": {
+        "label": "Kamyon FL-001",
+        "title": "Araç FL-001",
+        "fields": {
+          "id": "FL-001",
+          "route": "Rota A-12",
+          "status": "Aktif — topluyor"
+        }
+      },
+      "truck_b": {
+        "label": "Kamyon FL-014",
+        "title": "Araç FL-014",
+        "fields": {
+          "id": "FL-014",
+          "route": "Depoda beklemede",
+          "status": "Boşta — hazır"
+        }
+      },
+      "intersection_a": {
+        "label": "Kavşak A",
+        "title": "Ana Cad. & 5.",
+        "fields": {
+          "traffic": "Orta yoğunluk",
+          "event": "Sinyal gecikmesi",
+          "flow": "Ortalama 27 km/s"
+        }
+      },
+      "intersection_b": {
+        "label": "Kavşak B",
+        "title": "Liman Yolu & 2.",
+        "fields": {
+          "traffic": "Açık",
+          "event": "Yok",
+          "flow": "Ortalama 41 km/s"
+        }
+      },
+      "weather": {
+        "label": "Hava İstasyonu",
+        "title": "İstasyon ENV-003",
+        "fields": {
+          "temperature": "18°C",
+          "humidity": "%62",
+          "airQuality": "İyi (AQI 42)"
+        }
+      },
+      "camera": {
+        "label": "Güvenlik Kamerası",
+        "title": "Kamera SAF-09",
+        "fields": {
+          "status": "Uyarı — duman imzası",
+          "coverage": "Meydan Kuzey",
+          "link": "Kamu Güvenliği modülü"
+        }
+      },
+      "air_sensor": {
+        "label": "Hava Sensörü",
+        "title": "Sensör AIR-221",
+        "fields": {
+          "pm25": "38 µg/m³",
+          "trend": "Yükseliyor",
+          "zone": "Sanayi kenarı"
+        }
+      }
+    },
+    "fieldLabels": {
+      "location": "Konum",
+      "systems": "Sistemler",
+      "infrastructure": "Altyapı",
+      "status": "Durum",
+      "collection": "Toplama",
+      "id": "Araç Kimliği",
+      "route": "Rota",
+      "traffic": "Trafik",
+      "event": "Olay",
+      "flow": "Akış",
+      "temperature": "Sıcaklık",
+      "humidity": "Nem",
+      "airQuality": "Hava Kalitesi",
+      "coverage": "Kapsama",
+      "link": "Modül",
+      "pm25": "PM2.5",
+      "trend": "Trend",
+      "zone": "Bölge"
+    },
+    "emptyCategory": "Bu katmanda nesne yok.",
+    "ctaSolution": "Çözümü gör",
+    "ctaOps": "Operasyon",
+    "openPanel": "Detayları göster",
+    "closePanel": "Detayları kapat",
+    "dayMode": "Gündüz",
+    "nightMode": "Gece",
+    "legendTitle": "Gösterge",
+    "statuses": {
+      "ok": "Normal",
+      "warning": "Uyarı",
+      "critical": "Kritik",
+      "active": "Aktif"
+    },
+    "ticker": {
+      "live": "Canlı demo",
+      "bins": "Online konteyner",
+      "alerts": "Kritik",
+      "fleet": "Filo",
+      "traffic": "Ort. km/s",
+      "aqi": "AQI"
+    }
+  },
+  "industries": {
+    "metaTitle": "Sektörler",
+    "badge": "Sektörler",
+    "title": "Kentsel organizasyonlar için tasarlandı",
+    "description": "citylinks; belediyeleri, akıllı şehir programlarını, araştırma kurumlarını, kamu hizmetlerini ve altyapı ortaklarını destekler.",
+    "challenge": "Zorluk",
+    "help": "citylinks nasıl yardımcı olur",
+    "items": {
+      "0": {
+        "title": "Belediyeler",
+        "challenge": "Parçalı sistemler ve birimler arasında sınırlı operasyonel görünürlük.",
+        "help": "Atık, filo, trafik ve vatandaş hizmetlerini birleştiren birleşik platform.",
+        "modules": [
+          "Atık",
+          "Filo",
+          "GIS",
+          "Vatandaş Hizmetleri"
+        ]
+      },
+      "1": {
+        "title": "Akıllı Şehirler",
+        "challenge": "IoT ağlarını, GIS verilerini ve operasyonel sistemleri ölçekte entegre etme.",
+        "help": "Şehir geneli dijital altyapı için açık entegrasyon mimarisi.",
+        "modules": [
+          "IoT",
+          "GIS",
+          "Panolar",
+          "API'ler"
+        ]
+      },
+      "2": {
+        "title": "Üniversiteler",
+        "challenge": "Araştırma ve pilot projeler gerçekçi kentsel veri platformlarına ihtiyaç duyar.",
+        "help": "Kentsel teknoloji çalışmaları için demo ortamı ve araştırma kaynakları.",
+        "modules": [
+          "Araştırma",
+          "Açık Veri",
+          "Demo Platformu"
+        ]
+      },
+      "3": {
+        "title": "Araştırma Merkezleri",
+        "challenge": "Çalışmalar için birlikte çalışabilir kentsel veri altyapısına erişim.",
+        "help": "Teknik kaynaklar, standart dokümantasyonu ve araştırma yönleri.",
+        "modules": [
+          "Araştırma",
+          "Standartlar",
+          "Veri Setleri"
+        ]
+      },
+      "4": {
+        "title": "Kamu Hizmetleri",
+        "challenge": "Coğrafi alanlar genelinde altyapı varlıklarını izleme.",
+        "help": "Kamu hizmeti ağları ve hizmet alanları için GIS entegreli izleme.",
+        "modules": [
+          "GIS",
+          "İzleme",
+          "Altyapı"
+        ]
+      },
+      "5": {
+        "title": "Atık Şirketleri",
+        "challenge": "Toplama rotalarını optimize etme ve konteyner düzeyinde görünürlük.",
+        "help": "Akıllı konteyner izleme, rota optimizasyonu ve filo koordinasyonu.",
+        "modules": [
+          "Atık",
+          "Filo",
+          "Rota Optimizasyonu"
+        ]
+      }
+    },
+    "ctaTitle": "Organizasyonunuzun ihtiyaçlarını görüşün",
+    "ctaPrimary": "Bize Ulaşın",
+    "ctaSecondary": "Araştırmayı Görüntüle"
+  },
+  "roadmap": {
+    "metaTitle": "Yol Haritası",
+    "badge": "Yol Haritası",
+    "title": "Bağlı şehir altyapısı inşa ediyoruz",
+    "description": "Bugünkü bağlı altyapıdan yarının araştırma yönlerine ürün evrimimiz.",
+    "milestones": {
+      "0": {
+        "year": "2026",
+        "title": "Web Sitesi",
+        "description": "Halka açık platform lansmanı ve ürün konumlandırması.",
+        "status": "current"
+      },
+      "1": {
+        "year": "2026",
+        "title": "Prototip",
+        "description": "Ön uç platform prototipi ve pano demosu.",
+        "status": "current"
+      },
+      "2": {
+        "year": "2026–2027",
+        "title": "Belediye Pilotu",
+        "description": "İlk belediye pilot programı kurulumu.",
+        "status": "next"
+      },
+      "3": {
+        "year": "2027",
+        "title": "İlk Akıllı Şehir",
+        "description": "Şehir geneli dijital altyapı kurulumu.",
+        "status": "future"
+      },
+      "4": {
+        "year": "Gelecek",
+        "title": "Yapay Zeka Platformu",
+        "description": "Bağlı altyapı üzerine inşa edilmiş akıllı sistemler.",
+        "status": "research"
+      },
+      "5": {
+        "year": "Gelecek",
+        "title": "Şehir Temel Modeli",
+        "description": "Şehir ölçeğinde kentsel zeka için araştırma yönü.",
+        "status": "research"
+      }
+    },
+    "statusLabels": {
+      "current": "Mevcut",
+      "next": "Sonraki",
+      "future": "Gelecek",
+      "research": "Araştırma Yönü"
+    },
+    "phases": {
+      "0": {
+        "label": "Bugün",
+        "description": "IoT, GIS, bulut platformu, izleme, panolar, veri entegrasyonu."
+      },
+      "1": {
+        "label": "Sonraki",
+        "description": "Genişletilmiş kurulumlar, daha fazla entegrasyon, şehir geneli dijital altyapı."
+      },
+      "2": {
+        "label": "Gelecek Araştırma",
+        "description": "Kentsel zeka, şehir simülasyonu, temel modeller — yalnızca araştırma yönleri."
+      }
+    },
+    "ctaTitle": "Bu yolculukta bize katılın",
+    "ctaPrimary": "İletişim",
+    "ctaSecondary": "citylinks Hakkında"
+  },
+  "caseStudies": {
+    "metaTitle": "Vaka Çalışmaları",
+    "badge": "Vaka Çalışmaları",
+    "title": "Gerçek şehirler. Gerçek etki.",
+    "description": "citylinks vaka çalışmaları gelecekteki belediye kurulumlarını, pilot programları ve altyapı projelerini belgeleyecektir.",
+    "disclaimer": "Gerçek kurulumlar olana kadar vaka çalışması yayınlamıyoruz. Burada hiçbir müşteri veya belediye sözleşmesi temsil edilmemektedir.",
+    "categories": [
+      "Belediye Pilotu",
+      "Atık Yönetimi",
+      "Mobilite",
+      "Çevre",
+      "Altyapı"
+    ],
+    "ctaTitle": "Pilot programa ilgi duyuyor musunuz?",
+    "ctaPrimary": "Bize Ulaşın"
+  },
+  "research": {
+    "metaTitle": "Araştırma",
+    "badge": "Araştırma",
+    "title": "Geleceğin şehirlerinin altyapısını araştırıyoruz",
+    "description": "citylinks yalnızca yazılım değil, kentsel teknoloji etrafında bilgi ve altyapı da inşa ediyor.",
+    "challengesTitle": "Kentsel Zorluklar",
+    "challengesSubtitle": "Akıllı şehir araştırmasında keşfettiğimiz konular.",
+    "challenges": [
+      "Kentsel büyüme",
+      "Altyapı karmaşıklığı",
+      "Atık yönetimi",
+      "Mobilite",
+      "İklim dayanıklılığı",
+      "Çevresel izleme",
+      "Veri parçalanması",
+      "Şehir birlikte çalışabilirliği"
+    ],
+    "datasetsTitle": "Açık Veri Setleri",
+    "datasetsSubtitle": "Araştırma kütüphanesi arayüzü — yalnızca kamu kaynak yer tutucuları.",
+    "datasetFilters": [
+      "Mobilite",
+      "Atık",
+      "Çevre",
+      "Altyapı",
+      "GIS",
+      "Nüfus",
+      "Kentsel Planlama"
+    ],
+    "datasetsPlaceholder": "Kamu veri seti referansları burada listelenecektir. Hiçbir özel veri seti iddia edilmemektedir.",
+    "whitepapersTitle": "Teknik Raporlar",
+    "whitepapersSubtitle": "Gelecekteki citylinks araştırma yayınları.",
+    "whitepapersPlaceholder": "Gelecekteki yayınlar için hazırlanan araştırma makalesi düzenleri.",
+    "standardsTitle": "Açık Standartlar",
+    "standardsSubtitle": "Birlikte çalışabilirlik şehirler için neden önemlidir.",
+    "standards": [
+      "Açık API'ler",
+      "GIS standartları",
+      "IoT protokolleri",
+      "Kentsel veri birlikte çalışabilirliği",
+      "Açık veri"
+    ],
+    "standardsDesc": "Bağlı kentsel altyapı için standartlar ve protokoller.",
+    "futureTitle": "Gelecek Araştırma",
+    "futureSubtitle": "Araştırma yönleri — mevcut ürün yetenekleri değil.",
+    "futureTopics": [
+      "Kentsel dijital ikizler",
+      "Şehir ölçeğinde simülasyon",
+      "Kentsel veri altyapısı",
+      "Tahmine dayalı altyapı",
+      "Şehir temel modelleri",
+      "Otonom belediye sistemleri"
+    ],
+    "linkTech": "Teknik Kaynakları Görüntüle →",
+    "linkStandards": "Standartları Keşfet →",
+    "ctaTitle": "Kentsel araştırmada iş birliği yapın",
+    "ctaPrimary": "Araştırma Talebi"
+  },
+  "about": {
+    "metaTitle": "Hakkımızda",
+    "badge": "Hakkımızda",
+    "title": "Şehirlerin dijital altyapısını inşa ediyoruz",
+    "description": "citylinks kentsel sistemleri tek bir platformda birleştirir — şehirlerin giderek karmaşıklaşan altyapıyı anlamasına ve yönetmesine yardımcı olur.",
+    "missionTitle": "Misyonumuz",
+    "mission": "Şehirlerin giderek karmaşıklaşan altyapıyı anlamasına ve yönetmesine yardımcı olan teknoloji yaratmak.",
+    "visionTitle": "Vizyonumuz",
+    "vision": "Şehirlerin bağlı, birlikte çalışabilir dijital altyapı aracılığıyla işlediği bir gelecek.",
+    "whyTitle": "Neden citylinks",
+    "whySubtitle": "Kentsel verideki fırsat.",
+    "whyText": "Şehirler altyapı, sensörler ve belediye sistemlerinden muazzam miktarda veri üretir. Ancak bu sistemler genellikle parçalı kalır. citylinks bunları birleşik bir dijital katmanda birleştirmeyi hedefler — şehri tek bir operasyonel sistem olarak görünür kılar.",
+    "teamTitle": "Ekip",
+    "teamSubtitle": "Şirket büyüdükçe ekip bilgileri eklenecektir.",
+    "partnersTitle": "Ortaklar",
+    "partnersSubtitle": "Ortaklık mimarisi — hiçbir ortaklık iddia edilmemektedir.",
+    "partnersPlaceholder": "Ortak logoları ve ilişkileri kurulduğunda burada görünecektir.",
+    "ctaTitle": "citylinks hakkında daha fazla bilgi edinin",
+    "ctaPrimary": "İletişim",
+    "ctaSecondary": "Araştırma"
+  },
+  "contact": {
+    "metaTitle": "İletişim",
+    "badge": "İletişim",
+    "title": "citylinks ile iletişime geçin",
+    "description": "Demo rezervasyonu yapın, ortaklıkları, araştırma iş birliğini veya genel soruları görüşün.",
+    "emailLabel": "E-posta",
+    "emailNote": "E-posta tercih ederseniz doğrudan bize yazın:",
+    "inquiryTitle": "Talep türleri",
+    "inquiries": [
+      "Demo Rezervasyonu — Belediye platform turu",
+      "Belediye — Şehir operasyonları ve pilotlar",
+      "Ortaklık — Entegrasyon ve ortak teslimat",
+      "Yatırımcı — Şirket ve ürün vizyonu",
+      "Araştırma — Kentsel teknoloji iş birliği",
+      "Genel Talep — Diğer sorular"
+    ],
+    "form": {
+      "name": "Ad",
+      "organization": "Organizasyon",
+      "role": "Rol",
+      "email": "E-posta",
+      "country": "Ülke",
+      "inquiryType": "Talep Türü",
+      "message": "Mesaj",
+      "orgType": "Organizasyon Türü",
+      "cityRegion": "Şehir / Bölge",
+      "types": [
+        "Demo Rezervasyonu",
+        "Belediye",
+        "Ortaklık",
+        "Yatırımcı",
+        "Araştırma",
+        "Genel Talep"
+      ]
+    }
+  },
+  "faq": {
+    "metaTitle": "SSS",
+    "badge": "SSS",
+    "title": "Sık sorulan sorular",
+    "description": "citylinks ve platform hakkında yaygın sorular.",
+    "items": {
+      "0": {
+        "q": "citylinks nedir?",
+        "a": "citylinks; kentsel altyapıyı, IoT cihazlarını, GIS verilerini ve belediye operasyonel sistemlerini izleme ve koordinasyon için tek bir katmanda birleştiren birleşik bir dijital platformdur."
+      },
+      "1": {
+        "q": "citylinks nasıl çalışır?",
+        "a": "citylinks mevcut sistemleri ve sensörleri bağlar, kentsel veriyi tek bir platformda toplar, operasyonları haritalar ve panolar aracılığıyla görselleştirir ve koordineli şehir hizmetlerini destekler."
+      },
+      "2": {
+        "q": "citylinks kimler için tasarlandı?",
+        "a": "Belediye hükümetleri, akıllı şehir organizasyonları, araştırma kurumları, kamu hizmetleri, altyapı şirketleri ve kentsel teknoloji ortakları."
+      },
+      "3": {
+        "q": "Şehirlerin yeni sensörlere ihtiyacı var mı?",
+        "a": "Gerekli değil. citylinks mevcut altyapı ve IoT cihazlarıyla entegre olmak için tasarlanmıştır."
+      },
+      "4": {
+        "q": "citylinks mevcut altyapıyla entegre olabilir mi?",
+        "a": "Evet. Açık entegrasyon mimarisi temel bir tasarım ilkesidir — tam değiştirme gerektirmeden sistemleri bağlar."
+      },
+      "5": {
+        "q": "citylinks GIS destekliyor mu?",
+        "a": "Evet. GIS entegrasyonu citylinks'in merkezindedir — harita katmanları, altyapı nesneleri ve mekansal görselleştirme."
+      },
+      "6": {
+        "q": "citylinks IoT cihazlarına bağlanabilir mi?",
+        "a": "Evet. IoT bağlantısı temel bir yetenektir — sensörler, ağ geçitleri ve cihaz telemetrisi."
+      },
+      "7": {
+        "q": "citylinks bulut tabanlı mı?",
+        "a": "Platform mimarisi bulut tabanlıdır ve ölçeklenebilir belediye kurulumları için tasarlanmıştır."
+      },
+      "8": {
+        "q": "Üniversiteler citylinks kullanabilir mi?",
+        "a": "Evet. citylinks araştırma kurumlarını demo ortamları ve teknik kaynaklarla destekler."
+      },
+      "9": {
+        "q": "citylinks şu anda kullanılabilir mi?",
+        "a": "citylinks erken geliştirme aşamasındadır. Web sitesi ve pano demosu bir prototipi temsil eder — pilotları görüşmek için bizimle iletişime geçin."
+      }
+    }
+  },
+  "privacy": {
+    "metaTitle": "Gizlilik Politikası",
+    "badge": "Yasal",
+    "title": "Gizlilik Politikası",
+    "description": "citylinks web sitesi ve iletişim verilerini nasıl işler.",
+    "sections": {
+      "0": {
+        "title": "Veri Toplama",
+        "content": "citylinks, iletişim formları, demo talepleri ve web sitesi etkileşimleri aracılığıyla sağladığınız bilgileri toplayabilir."
+      },
+      "1": {
+        "title": "Web Sitesi Analitiği",
+        "content": "Web sitesi kullanımını anlamak için analitik araçlar kullanabiliriz. Analitik veriler toplu haldedir ve bireyleri tanımlamaz."
+      },
+      "2": {
+        "title": "İletişim Bilgileri",
+        "content": "İletişim formları aracılığıyla gönderilen bilgiler, taleplere yanıt vermek ve citylinks hizmetlerini görüşmek için kullanılır."
+      },
+      "3": {
+        "title": "Çerezler",
+        "content": "Bu web sitesi işlevsellik ve analitik için çerez kullanabilir. Tarayıcınızda çerez tercihlerini yönetebilirsiniz."
+      },
+      "4": {
+        "title": "Veri Saklama",
+        "content": "İletişim ve talep verileri yanıtlamak ve iş kayıtlarını korumak için gerektiği sürece saklanır."
+      },
+      "5": {
+        "title": "Kullanıcı Hakları",
+        "content": "citylinks ile iletişime geçerek kişisel verilere erişim veya silme talep edebilirsiniz."
+      },
+      "6": {
+        "title": "Veri Koruma",
+        "content": "citylinks geçerli veri koruma gereksinimlerine uymayı amaçlar. Yasal metin üretimden önce gözden geçirilmelidir."
+      },
+      "7": {
+        "title": "Üçüncü Taraf Hizmetler",
+        "content": "Web sitesi barındırma, analitik ve iletişim için üçüncü taraf hizmetler kullanabilir."
+      },
+      "8": {
+        "title": "GDPR",
+        "content": "citylinks AB ziyaretçileri için geçerli GDPR gereksinimlerine uymayı amaçlar. Resmi uyumluluk henüz sağlanmamıştır."
+      },
+      "9": {
+        "title": "İletişim",
+        "content": "Gizlilik soruları için iletişim sayfası aracılığıyla citylinks'e ulaşın."
+      }
+    }
+  },
+  "terms": {
+    "metaTitle": "Kullanım Koşulları",
+    "badge": "Yasal",
+    "title": "Kullanım Koşulları",
+    "description": "citylinks web sitesi ve demo ortamının kullanımını düzenleyen koşullar.",
+    "sections": {
+      "0": {
+        "title": "Web Sitesi Kullanımı",
+        "content": "Bu web sitesi citylinks hakkında bilgilendirme amaçlıdır. İçerik önceden haber verilmeksizin değişebilir."
+      },
+      "1": {
+        "title": "Platform Erişimi",
+        "content": "citylinks platform hizmetlerine erişim ayrı bir anlaşma gerektirir. Demo ortamı yalnızca değerlendirme içindir."
+      },
+      "2": {
+        "title": "Demo Ortamı",
+        "content": "Pano demosu yalnızca örnek veri gösterir. Gerçek şehir sistemleri, kimlik doğrulama veya üretim hizmetleri sağlanmaz."
+      },
+      "3": {
+        "title": "Fikri Mülkiyet",
+        "content": "citylinks markası, tasarımı ve içeriği korunmaktadır. Yetkisiz çoğaltma yasaktır."
+      },
+      "4": {
+        "title": "Kullanıcı Sorumlulukları",
+        "content": "Kullanıcılar web sitesini kötüye kullanmamalı, yetkisiz erişim denememeli veya yanlış bilgi göndermemelidir."
+      },
+      "5": {
+        "title": "Sınırlamalar",
+        "content": "citylinks bu web sitesini ve demoyu olduğu gibi sağlar. Kullanılabilirlik veya doğruluk konusunda garanti verilmez."
+      },
+      "6": {
+        "title": "Üçüncü Taraf Hizmetler",
+        "content": "Web sitesi kendi koşullarına tabi üçüncü taraf hizmetlere bağlantı verebilir veya bunları entegre edebilir."
+      },
+      "7": {
+        "title": "Değişiklikler",
+        "content": "Bu koşullar güncellenebilir. Kullanıma devam, revize edilmiş koşulların kabulü anlamına gelir."
+      },
+      "8": {
+        "title": "İletişim",
+        "content": "Bu koşullar hakkındaki sorular iletişim sayfası aracılığıyla yönlendirilebilir."
+      }
+    }
+  },
+  "login": {
+    "metaTitle": "Giriş"
+  },
+  "dashboard": {
+    "metaTitle": "Pano Demosu",
+    "overview": "Genel Bakış",
+    "cityMap": "Şehir Haritası",
+    "waste": "Atık",
+    "fleet": "Filo",
+    "traffic": "Trafik",
+    "environment": "Çevre",
+    "publicSafety": "Kamusal Güvenlik",
+    "citizenServices": "Vatandaş Hizmetleri",
+    "devices": "Cihazlar",
+    "analytics": "Analitik",
+    "cityOverview": "Şehir Genel Bakış",
+    "cityStatus": "Şehir Durumu",
+    "connectedDevices": "Bağlı Cihazlar",
+    "activeAlerts": "Aktif Uyarılar",
+    "fleetActive": "Aktif Filo",
+    "recentAlerts": "Son Uyarılar",
+    "demoMap": "Demo harita — örnek veri",
+    "wasteManagement": "Atık Yönetimi",
+    "capacity": "Kapasite",
+    "congestion": "Tıkanıklık",
+    "activeEvents": "Aktif Olaylar",
+    "avgSpeed": "Ort. Hız",
+    "temperature": "Sıcaklık",
+    "humidity": "Nem",
+    "airQuality": "Hava Kalitesi",
+    "noise": "Gürültü",
+    "flood": "Sel",
+    "placeholders": {
+      "public-safety": "Olay izleme ve uyarı görünürlüğü — demo verisi.",
+      "citizen-services": "Vatandaş talep yönlendirme ve durum takibi — demo verisi.",
+      "devices": "Bağlı cihaz envanteri ve sağlık durumu — demo verisi.",
+      "analytics": "Operasyonel analitik ve trend görselleştirme — demo verisi."
+    },
+    "demoCity": "Demo Şehir"
+  }
+}

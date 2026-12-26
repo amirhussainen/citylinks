@@ -1,0 +1,139 @@
+{
+  "nav": {
+    "platform": "Platform",
+    "solutions": "Çözümler",
+    "technology": "Teknoloji",
+    "interactiveCity": "Etkileşimli Şehir",
+    "industries": "Sektörler",
+    "research": "Araştırma",
+    "company": "Şirket",
+    "myCityLink": "citylinks'im",
+    "bookDemo": "Demo Al",
+    "language": "Dil",
+    "openMenu": "Menüyü aç",
+    "closeMenu": "Menüyü kapat",
+    "brandTagline": "Kentsel Teknoloji Platformu"
+  },
+  "hero": {
+    "brand": "citylinks",
+    "badge": "Bağlı şehir altyapısı",
+    "title": "Daha akıllı şehirler için",
+    "titleHighlight": "tek bağlı platform",
+    "description": "Kentsel altyapı, IoT, GIS ve operasyonları tek platformda bağlayın.",
+    "primaryCta": "citylinks'i Keşfet",
+    "secondaryCta": "Demo Rezervasyonu",
+    "tertiaryCta": "Etkileşimli Şehri Keşfet"
+  },
+  "introduction": {
+    "badge": "citylinks",
+    "title": "Şehirler için tek dijital katman",
+    "subtitle": "citylinks, parçalı kentsel sistemleri tek bir operasyonel platformda birleştirir.",
+    "inputs": {
+      "citySystems": "Şehir Sistemleri",
+      "sensors": "Sensörler",
+      "gis": "GIS",
+      "operationalData": "Operasyonel Veri"
+    },
+    "platformLabel": "Entegrasyon ve Veri Platformu",
+    "output": "Tek Birleşik Şehir Platformu"
+  },
+  "challenges": {
+    "badge": "Kentsel Zorluklar",
+    "title": "Şehirler parçalı altyapıyla karşı karşıya",
+    "subtitle": "Modern şehirler değerli veri üretir — ancak sistemler nadiren etkili iletişim kurar.",
+    "items": {
+      "0": { "title": "Bağlantısız altyapı", "description": "Fiziksel varlıklar ve dijital sistemler izole çalışır." },
+      "1": { "title": "Birden fazla bağımsız sistem", "description": "Atık, trafik, çevre ve hizmetler ayrı araçlar kullanır." },
+      "2": { "title": "Sınırlı gerçek zamanlı görünürlük", "description": "Operasyon ekiplerinin birleşik bir şehir görünümü yoktur." },
+      "3": { "title": "Manuel operasyonlar", "description": "Koordinasyon telefon görüşmelerine ve tablolara bağlıdır." },
+      "4": { "title": "Veri adaları", "description": "GIS, IoT ve belediye verileri ayrı kalır." },
+      "5": { "title": "Verimsiz rotalar", "description": "Filo ve toplama rotalarında canlı optimizasyon yoktur." },
+      "6": { "title": "Gecikmiş olay tespiti", "description": "Bağlı izleme olmadan sorunlar geç fark edilir." },
+      "7": { "title": "Karmaşık altyapı yönetimi", "description": "Büyüyen şehirler mevcut operasyonel araçları zorlar." }
+    }
+  },
+  "solution": {
+    "badge": "citylinks Çözümü",
+    "title": "Tek dijital operasyonel katman",
+    "subtitle": "citylinks, fiziksel sistemler ile şehir operasyonları arasında bağlı bir altyapı katmanı oluşturur.",
+    "layers": {
+      "infrastructure": "Kentsel Altyapı",
+      "dataLayer": "citylinks Veri Katmanı",
+      "platform": "citylinks Platformu",
+      "operations": "Pano ve Operasyonlar"
+    }
+  },
+  "capabilities": {
+    "badge": "Temel Yetenekler",
+    "title": "Bağlı şehir operasyonları için tasarlandı",
+    "subtitle": "İzleme, entegrasyon ve koordinasyon için platform modülleri.",
+    "monitoring": { "title": "Kentsel İzleme", "description": "Şehir genelinde neler olduğunu tek operasyonel görünümden izleyin." },
+    "iot": { "title": "IoT Bağlantısı", "description": "Mevcut sistemleri yeniden kurmadan şehir altyapısını bağlayın." },
+    "gis": { "title": "GIS Entegrasyonu", "description": "Her operasyon için harita katmanları, altyapı nesneleri ve mekansal bağlam." },
+    "fleet": { "title": "Filo Operasyonları", "description": "Araçları, rotaları ve belediye filosu performansını gerçek zamanlı takip edin." },
+    "environment": { "title": "Çevresel İzleme", "description": "Hava durumu, hava kalitesi, gürültü ve çevresel sensör verileri." },
+    "infrastructure": { "title": "Altyapı Görünürlüğü", "description": "Binalar, kamu hizmetleri ve kamusal altyapının bağlı görünümü." },
+    "citizen": { "title": "Vatandaş Hizmetleri", "description": "Raporları ve talepleri ilgili belediye birimlerine yönlendirin." },
+    "apis": { "title": "Açık API'ler", "description": "Harici sistemleri ve belediye uygulamalarını açık arayüzlerle entegre edin." }
+  },
+  "howItWorks": {
+    "badge": "citylinks Nasıl Çalışır",
+    "title": "Bağlantıdan operasyona",
+    "subtitle": "Bağlı şehir altyapısı için dört adımlı mimari.",
+    "steps": {
+      "connect": { "title": "Bağlan", "description": "Cihazları, sensörleri ve mevcut belediye sistemlerini bağlayın." },
+      "collect": { "title": "Topla", "description": "Kentsel veriyi tüm kaynaklardan tek platformda toplayın." },
+      "visualize": { "title": "Görselleştir", "description": "Haritalar ve panolar aracılığıyla şehir operasyonlarını anlayın." },
+      "operate": { "title": "Operasyon", "description": "Hizmetleri, filoyu ve altyapıyı tek katmandan koordine edin." }
+    }
+  },
+  "metrics": {
+    "badge": "Platform Faydaları",
+    "title": "Kavramsal platform değeri",
+    "subtitle": "Birleşik şehir altyapısının faydaları — benimsenme istatistikleri değil.",
+    "items": {
+      "0": { "value": "1", "label": "Birleşik Platform", "description": "Şehir operasyonları için tek katman" },
+      "1": { "value": "6+", "label": "Kentsel Sistemler", "description": "Atık, filo, trafik ve daha fazlası" },
+      "2": { "value": "Gerçek zamanlı", "label": "Altyapı Görünürlüğü", "description": "Canlı operasyonel bağlam" },
+      "3": { "value": "Açık", "label": "Entegrasyon Mimarisi", "description": "Mevcut sistemleri bağlayın" },
+      "4": { "value": "Şehir geneli", "label": "Ölçeklenebilirlik", "description": "Pilot uygulamadan tam kuruluma" }
+    }
+  },
+  "cta": {
+    "title": "Şehrinizi tek bağlı sistem olarak görün.",
+    "description": "citylinks'in kentsel altyapıyı, IoT'yi ve GIS'i tek platformda nasıl birleştirdiğini keşfetmek için demo rezervasyonu yapın.",
+    "primaryCta": "Demo Rezervasyonu",
+    "secondaryCta": "Platformu Keşfet"
+  },
+  "footer": {
+    "tagline": "Bağlı şehirler için birleşik dijital altyapı. Kentsel sistemleri, veriyi ve operasyonları birbirine bağlar.",
+    "platform": "Platform",
+    "platformOverview": "Platform Genel Bakış",
+    "technology": "Teknoloji",
+    "interactiveCity": "Etkileşimli Şehir",
+    "dashboardDemo": "Pano Demosu",
+    "solutions": "Çözümler",
+    "company": "Şirket",
+    "about": "Hakkımızda",
+    "privacy": "Gizlilik Politikası",
+    "terms": "Kullanım Koşulları",
+    "faq": "SSS",
+    "copy": "© {year} citylinks. Tüm hakları saklıdır.",
+    "prototypeNote": "Prototip web sitesi — yalnızca demo verisi.",
+    "email": "info@citylinks.ir"
+  },
+  "metadata": {
+    "title": "citylinks — Daha Akıllı Şehirler için Bağlı Platform",
+    "description": "citylinks; kentsel altyapıyı, IoT cihazlarını, GIS verilerini ve belediye sistemlerini şehir operasyonları için birleşik bir platformda bir araya getirir."
+  },
+  "theme": {
+    "switchToLight": "Açık moda geç",
+    "switchToDark": "Koyu moda geç"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Bu yol henüz bağlı değil gibi görünüyor.",
+    "description": "Aradığınız sayfa citylinks ağının bir parçası değil.",
+    "home": "citylinks'e Dön"
+  }
+}

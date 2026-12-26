@@ -1,0 +1,139 @@
+{
+  "nav": {
+    "platform": "Platform",
+    "solutions": "Solutions",
+    "technology": "Technology",
+    "interactiveCity": "Interactive City",
+    "industries": "Industries",
+    "research": "Research",
+    "company": "Company",
+    "myCityLink": "My citylinks",
+    "bookDemo": "Book a Demo",
+    "language": "Language",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "brandTagline": "Urban Technology Platform"
+  },
+  "hero": {
+    "brand": "citylinks",
+    "badge": "Connected city infrastructure",
+    "title": "One connected platform for",
+    "titleHighlight": "smarter cities",
+    "description": "Connect urban infrastructure, IoT, GIS, and operations in one platform.",
+    "primaryCta": "Explore citylinks",
+    "secondaryCta": "Book a Demo",
+    "tertiaryCta": "Explore the Interactive City"
+  },
+  "introduction": {
+    "badge": "citylinks",
+    "title": "One digital layer for cities",
+    "subtitle": "citylinks unifies fragmented urban systems into a single operational platform.",
+    "inputs": {
+      "citySystems": "City Systems",
+      "sensors": "Sensors",
+      "gis": "GIS",
+      "operationalData": "Operational Data"
+    },
+    "platformLabel": "Integration & Data Platform",
+    "output": "One Unified City Platform"
+  },
+  "challenges": {
+    "badge": "Urban Challenges",
+    "title": "Cities face fragmented infrastructure",
+    "subtitle": "Modern cities generate valuable data — but systems rarely communicate effectively.",
+    "items": {
+      "0": { "title": "Disconnected infrastructure", "description": "Physical assets and digital systems operate in isolation." },
+      "1": { "title": "Multiple independent systems", "description": "Waste, traffic, environment, and services use separate tools." },
+      "2": { "title": "Limited real-time visibility", "description": "Operations teams lack a unified view of city status." },
+      "3": { "title": "Manual operations", "description": "Coordination depends on phone calls and spreadsheets." },
+      "4": { "title": "Data silos", "description": "GIS, IoT, and municipal data remain separated." },
+      "5": { "title": "Inefficient routes", "description": "Fleet and collection routes lack live optimization." },
+      "6": { "title": "Delayed incident detection", "description": "Issues surface late without connected monitoring." },
+      "7": { "title": "Complex infrastructure management", "description": "Growing cities strain existing operational tools." }
+    }
+  },
+  "solution": {
+    "badge": "The citylinks Solution",
+    "title": "One digital operational layer",
+    "subtitle": "citylinks creates a connected infrastructure layer between physical systems and city operations.",
+    "layers": {
+      "infrastructure": "Urban Infrastructure",
+      "dataLayer": "citylinks Data Layer",
+      "platform": "citylinks Platform",
+      "operations": "Dashboard & Operations"
+    }
+  },
+  "capabilities": {
+    "badge": "Core Capabilities",
+    "title": "Built for connected city operations",
+    "subtitle": "Platform modules for monitoring, integration, and coordination.",
+    "monitoring": { "title": "Urban Monitoring", "description": "See what is happening across the city from one operational view." },
+    "iot": { "title": "IoT Connectivity", "description": "Connect city infrastructure without rebuilding your existing systems." },
+    "gis": { "title": "GIS Integration", "description": "Map layers, infrastructure objects, and spatial context for every operation." },
+    "fleet": { "title": "Fleet Operations", "description": "Track vehicles, routes, and municipal fleet performance in real time." },
+    "environment": { "title": "Environmental Monitoring", "description": "Weather, air quality, noise, and environmental sensor data." },
+    "infrastructure": { "title": "Infrastructure Visibility", "description": "Connected view of buildings, utilities, and public infrastructure." },
+    "citizen": { "title": "Citizen Services", "description": "Route reports and requests to the relevant city departments." },
+    "apis": { "title": "Open APIs", "description": "Integrate external systems and municipal applications through open interfaces." }
+  },
+  "howItWorks": {
+    "badge": "How citylinks Works",
+    "title": "From connection to operation",
+    "subtitle": "A four-step architecture for connected city infrastructure.",
+    "steps": {
+      "connect": { "title": "Connect", "description": "Connect devices, sensors, and existing municipal systems." },
+      "collect": { "title": "Collect", "description": "Bring urban data from all sources into one platform." },
+      "visualize": { "title": "Visualize", "description": "Understand city operations through maps and dashboards." },
+      "operate": { "title": "Operate", "description": "Coordinate services, fleet, and infrastructure from one layer." }
+    }
+  },
+  "metrics": {
+    "badge": "Platform Benefits",
+    "title": "Conceptual platform value",
+    "subtitle": "Benefits of unified city infrastructure — not adoption statistics.",
+    "items": {
+      "0": { "value": "1", "label": "Unified Platform", "description": "One layer for city operations" },
+      "1": { "value": "6+", "label": "Urban Systems", "description": "Waste, fleet, traffic, and more" },
+      "2": { "value": "Real-time", "label": "Infrastructure Visibility", "description": "Live operational context" },
+      "3": { "value": "Open", "label": "Integration Architecture", "description": "Connect existing systems" },
+      "4": { "value": "City-wide", "label": "Scalability", "description": "From pilot to full deployment" }
+    }
+  },
+  "cta": {
+    "title": "See your city as one connected system.",
+    "description": "Book a demo to explore how citylinks connects urban infrastructure, IoT, and GIS into one platform.",
+    "primaryCta": "Book a Demo",
+    "secondaryCta": "Explore the Platform"
+  },
+  "footer": {
+    "tagline": "Unified digital infrastructure for connected cities. Connecting urban systems, data, and operations.",
+    "platform": "Platform",
+    "platformOverview": "Platform Overview",
+    "technology": "Technology",
+    "interactiveCity": "Interactive City",
+    "dashboardDemo": "Dashboard Demo",
+    "solutions": "Solutions",
+    "company": "Company",
+    "about": "About",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "faq": "FAQ",
+    "copy": "© {year} citylinks. All rights reserved.",
+    "prototypeNote": "Prototype website — demo data only.",
+    "email": "info@citylinks.ir"
+  },
+  "metadata": {
+    "title": "citylinks — Connected Platform for Smarter Cities",
+    "description": "citylinks connects urban infrastructure, IoT devices, GIS data, and municipal systems into one unified platform for city operations."
+  },
+  "theme": {
+    "switchToLight": "Switch to light mode",
+    "switchToDark": "Switch to dark mode"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Looks like this road isn't connected yet.",
+    "description": "The page you're looking for isn't part of the citylinks network.",
+    "home": "Return to citylinks"
+  }
+}

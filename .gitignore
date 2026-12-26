@@ -1,0 +1,31 @@
+# Secrets & environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+
+# Dependencies & build output
+node_modules/
+.next/
+dist/
+build/
+out/
+__pycache__/
+*.tsbuildinfo
+
+# Runtime data (never commit)
+data/contact-submissions.jsonl
+*.jsonl
+*.sql.dump
+*.dump
+*.backup
+*.tar.gz
+*.zip
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

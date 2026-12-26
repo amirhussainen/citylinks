@@ -1,0 +1,873 @@
+{
+  "common": {
+    "comingSoon": "Coming Soon",
+    "demoData": "Demo Data",
+    "demoVisualization": "Demo visualization",
+    "explore": "Explore →",
+    "placeholder": "Placeholder for future content",
+    "teamMember": "Team Member",
+    "sendRequest": "Send Request",
+    "sending": "Sending...",
+    "sendFailed": "Could not send your request. Please email info@citylinks.ir or try again.",
+    "requestReceived": "Request received",
+    "requestReceivedDesc": "Thank you for contacting citylinks. We will respond within one business day.",
+    "exitDemo": "← Exit Demo",
+    "exit": "Exit",
+    "allDataDemo": "All data is demo/sample",
+    "demoEnvironment": "Demo Environment",
+    "prototypeLogin": "Prototype Login",
+    "demoAuthNote": "Demo authentication — any credentials enter the dashboard.",
+    "forgotPassword": "Forgot password",
+    "welcomeBack": "Welcome back",
+    "email": "Email",
+    "password": "Password",
+    "login": "Login",
+    "signingIn": "Signing in...",
+    "faq": "FAQ"
+  },
+  "companyLinks": {
+    "about": "About",
+    "roadmap": "Roadmap",
+    "research": "Research",
+    "caseStudies": "Case Studies",
+    "contact": "Contact"
+  },
+  "platform": {
+    "metaTitle": "Platform",
+    "badge": "Platform",
+    "title": "One connected platform for city operations",
+    "description": "citylinks integrates IoT devices, GIS data, municipal systems, and operational workflows into a unified cloud platform for monitoring and coordination.",
+    "architectureTitle": "Platform Architecture",
+    "architectureSubtitle": "From physical infrastructure to operational visibility.",
+    "layers": {
+      "sources": "Data Sources",
+      "integration": "citylinks Integration Layer",
+      "dataPlatform": "citylinks Data Platform",
+      "cloud": "Cloud Infrastructure",
+      "visualization": "Visualization / Dashboard / APIs",
+      "operations": "City Operations"
+    },
+    "sourceItems": [
+      "IoT Sensors",
+      "Municipal Systems",
+      "GIS Sources",
+      "Fleet Systems",
+      "Public Infrastructure",
+      "External APIs"
+    ],
+    "features": {
+      "0": {
+        "title": "Data Integration",
+        "description": "Connect existing municipal systems, sensors, and external data sources without replacing infrastructure."
+      },
+      "1": {
+        "title": "IoT Connectivity",
+        "description": "Bring device telemetry, sensor states, and gateway data into a unified operational layer."
+      },
+      "2": {
+        "title": "AI-ready Architecture",
+        "description": "Platform architecture is designed to support future intelligent systems — not current ML functionality."
+      },
+      "3": {
+        "title": "Security",
+        "description": "Role-based access, encrypted transport, and infrastructure designed for municipal deployments."
+      },
+      "4": {
+        "title": "Scalability",
+        "description": "From district pilots to city-wide digital infrastructure with open integration patterns."
+      }
+    },
+    "ctaTitle": "See the platform in action",
+    "ctaDescription": "Explore the dashboard demo with realistic sample data.",
+    "ctaPrimary": "Dashboard Demo",
+    "ctaSecondary": "Book a Demo"
+  },
+  "solutions": {
+    "metaTitle": "Solutions",
+    "badge": "Solutions",
+    "title": "Urban systems, one digital layer",
+    "description": "citylinks modules for waste, fleet, traffic, environment, safety, and citizen services — each designed for municipal operations.",
+    "ctaTitle": "Find the right module for your city",
+    "ctaPrimary": "Book a Demo",
+    "ctaSecondary": "All Solutions",
+    "items": {
+      "waste-management": {
+        "title": "Waste Management",
+        "description": "Smart bins, collection routes, and overflow prevention.",
+        "longDescription": "Monitor smart bins, optimize collection routes, and prevent overflow across the city.",
+        "capabilities": [
+          "Smart Bins",
+          "Collection Optimization",
+          "Fleet Dispatch",
+          "Overflow Prevention"
+        ],
+        "visual": "Smart bins on city map with collection routes and truck positions.",
+        "ctaTitle": "Deploy Waste Management with citylinks"
+      },
+      "fleet-management": {
+        "title": "Fleet Management",
+        "description": "Vehicle tracking, route optimization, and fleet analytics.",
+        "longDescription": "Track municipal vehicles, optimize routes, and monitor fleet performance in real time.",
+        "capabilities": [
+          "Vehicle Tracking",
+          "Route Optimization",
+          "Fuel Efficiency",
+          "Driver Analytics"
+        ],
+        "visual": "Real-time city map with municipal vehicles and route paths.",
+        "ctaTitle": "Deploy Fleet Management with citylinks"
+      },
+      "traffic-monitoring": {
+        "title": "Traffic Monitoring",
+        "description": "Congestion monitoring, heatmaps, and road events.",
+        "longDescription": "Monitor congestion, visualize traffic patterns, and track road events.",
+        "capabilities": [
+          "Congestion Monitoring",
+          "Traffic Heatmaps",
+          "Road Events"
+        ],
+        "visual": "Animated road network with heatmap overlays.",
+        "ctaTitle": "Deploy Traffic Monitoring with citylinks"
+      },
+      "environmental-monitoring": {
+        "title": "Environmental Monitoring",
+        "description": "Weather, air quality, noise, and flood detection.",
+        "longDescription": "Track weather, air quality, noise levels, and flood risk across urban districts.",
+        "capabilities": [
+          "Weather",
+          "Air Quality",
+          "Noise Monitoring",
+          "Flood Detection"
+        ],
+        "visual": "City environment layer with switchable data overlays.",
+        "ctaTitle": "Deploy Environmental Monitoring with citylinks"
+      },
+      "public-safety": {
+        "title": "Public Safety",
+        "description": "Incident visibility, alerts, and monitoring layers.",
+        "longDescription": "Monitoring and visibility for incidents, alerts, and safety-related events.",
+        "capabilities": [
+          "Fire Detection",
+          "Smoke Alerts",
+          "Incident Reports"
+        ],
+        "visual": "City map showing alerts and incident locations.",
+        "ctaTitle": "Deploy Public Safety with citylinks"
+      },
+      "citizen-services": {
+        "title": "Citizen Services",
+        "description": "Reports, requests, and department routing.",
+        "longDescription": "Route citizen reports and requests to the relevant city departments.",
+        "capabilities": [
+          "Citizen Reports",
+          "Requests",
+          "Feedback"
+        ],
+        "visual": "Request flow from citizen to department with status tracking.",
+        "ctaTitle": "Deploy Citizen Services with citylinks"
+      }
+    },
+    "detailBadge": "Solution",
+    "capabilitiesLabel": "Capabilities",
+    "visualConcept": "Visual Concept"
+  },
+  "technology": {
+    "metaTitle": "Technology",
+    "badge": "Technology",
+    "title": "Infrastructure for connected cities",
+    "description": "citylinks is built on IoT connectivity, GIS integration, cloud infrastructure, and open APIs — not AI claims.",
+    "diagramsTitle": "System Diagrams",
+    "diagramsSubtitle": "Technical architecture for urban data infrastructure.",
+    "diagrams": {
+      "0": {
+        "title": "IoT Architecture",
+        "layers": [
+          "Sensors",
+          "Gateway / Network",
+          "citylinks",
+          "City Platform"
+        ],
+        "items": [
+          "Bins",
+          "Weather",
+          "Traffic",
+          "Environment"
+        ]
+      },
+      "1": {
+        "title": "GIS Integration",
+        "layers": [
+          "Map Sources",
+          "GIS Layer",
+          "Infrastructure Objects",
+          "citylinks Visualization"
+        ],
+        "items": [
+          "OpenStreetMap",
+          "Municipal GIS",
+          "Satellite"
+        ]
+      },
+      "2": {
+        "title": "Open API",
+        "layers": [
+          "External Systems",
+          "citylinks Open API",
+          "Municipal Applications"
+        ],
+        "items": [
+          "ERP",
+          "Fleet",
+          "Citizen Apps"
+        ]
+      },
+      "3": {
+        "title": "Edge Computing",
+        "layers": [
+          "Sensors",
+          "Edge Device",
+          "Local Processing",
+          "Cloud",
+          "citylinks"
+        ]
+      }
+    },
+    "features": {
+      "0": {
+        "title": "Cloud Platform",
+        "description": "Scalable cloud infrastructure for urban data ingestion, storage, and visualization."
+      },
+      "1": {
+        "title": "Data Lake",
+        "description": "Centralized urban data repository supporting multiple municipal systems and formats."
+      },
+      "2": {
+        "title": "Security",
+        "description": "Encrypted transport, access controls, and infrastructure designed for public-sector requirements."
+      }
+    },
+    "ctaTitle": "Explore technical resources",
+    "ctaPrimary": "Research",
+    "ctaSecondary": "Platform Overview"
+  },
+  "interactiveCity": {
+    "metaTitle": "Interactive City",
+    "title": "Interactive City",
+    "subtitle": "Live demo layers — status colors, day/night, and related solutions",
+    "exploreObjects": "Explore objects",
+    "legend": "Drag to orbit • Scroll to zoom • Click assets",
+    "categories": {
+      "all": "All",
+      "waste": "Waste",
+      "fleet": "Fleet",
+      "traffic": "Traffic",
+      "environment": "Environment",
+      "safety": "Safety",
+      "infrastructure": "Infrastructure"
+    },
+    "kinds": {
+      "building": "HQ",
+      "bin": "Smart bin",
+      "truck": "Truck",
+      "intersection": "Traffic light",
+      "weather": "Weather",
+      "camera": "CCTV",
+      "sensor": "Air sensor"
+    },
+    "objects": {
+      "building": {
+        "label": "HQ Building",
+        "title": "Central Municipal Building",
+        "fields": {
+          "location": "District 1, Block A",
+          "systems": "HVAC, Security, Utilities",
+          "infrastructure": "Water, Power, Network"
+        }
+      },
+      "bin_a": {
+        "label": "Smart Bin A",
+        "title": "Smart Bin WB-042",
+        "fields": {
+          "status": "78% capacity",
+          "collection": "Scheduled — Route A-12",
+          "location": "Park Ave & 3rd"
+        }
+      },
+      "bin_b": {
+        "label": "Smart Bin B",
+        "title": "Smart Bin WB-118",
+        "fields": {
+          "status": "96% capacity — full soon",
+          "collection": "Priority pickup",
+          "location": "Market Square"
+        }
+      },
+      "bin_c": {
+        "label": "Smart Bin C",
+        "title": "Smart Bin WB-007",
+        "fields": {
+          "status": "34% capacity",
+          "collection": "On schedule",
+          "location": "Riverside Walk"
+        }
+      },
+      "truck_a": {
+        "label": "Truck FL-001",
+        "title": "Vehicle FL-001",
+        "fields": {
+          "id": "FL-001",
+          "route": "Route A-12",
+          "status": "Active — collecting"
+        }
+      },
+      "truck_b": {
+        "label": "Truck FL-014",
+        "title": "Vehicle FL-014",
+        "fields": {
+          "id": "FL-014",
+          "route": "Depot standby",
+          "status": "Idle — ready"
+        }
+      },
+      "intersection_a": {
+        "label": "Junction A",
+        "title": "Main St & 5th Ave",
+        "fields": {
+          "traffic": "Moderate congestion",
+          "event": "Signal delay",
+          "flow": "27 km/h average"
+        }
+      },
+      "intersection_b": {
+        "label": "Junction B",
+        "title": "Harbor Rd & 2nd",
+        "fields": {
+          "traffic": "Clear",
+          "event": "None",
+          "flow": "41 km/h average"
+        }
+      },
+      "weather": {
+        "label": "Weather Station",
+        "title": "Station ENV-003",
+        "fields": {
+          "temperature": "18°C",
+          "humidity": "62%",
+          "airQuality": "Good (AQI 42)"
+        }
+      },
+      "camera": {
+        "label": "Safety Camera",
+        "title": "Camera SAF-09",
+        "fields": {
+          "status": "Alert — smoke signature",
+          "coverage": "Plaza North",
+          "link": "Public Safety module"
+        }
+      },
+      "air_sensor": {
+        "label": "Air Sensor",
+        "title": "Sensor AIR-221",
+        "fields": {
+          "pm25": "38 µg/m³",
+          "trend": "Rising",
+          "zone": "Industrial fringe"
+        }
+      }
+    },
+    "fieldLabels": {
+      "location": "Location",
+      "systems": "Connected Systems",
+      "infrastructure": "Infrastructure",
+      "status": "Status",
+      "collection": "Collection",
+      "id": "Vehicle ID",
+      "route": "Route",
+      "traffic": "Traffic",
+      "event": "Road Event",
+      "flow": "Traffic Flow",
+      "temperature": "Temperature",
+      "humidity": "Humidity",
+      "airQuality": "Air Quality",
+      "coverage": "Coverage",
+      "link": "Linked module",
+      "pm25": "PM2.5",
+      "trend": "Trend",
+      "zone": "Zone"
+    },
+    "emptyCategory": "No objects in this layer.",
+    "ctaSolution": "View solution",
+    "ctaOps": "Ops panel",
+    "openPanel": "Show details",
+    "closePanel": "Close details",
+    "dayMode": "Day",
+    "nightMode": "Night",
+    "legendTitle": "Legend",
+    "statuses": {
+      "ok": "OK",
+      "warning": "Warning",
+      "critical": "Critical",
+      "active": "Active"
+    },
+    "ticker": {
+      "live": "Live demo",
+      "bins": "Bins online",
+      "alerts": "Critical",
+      "fleet": "Fleet",
+      "traffic": "Avg km/h",
+      "aqi": "AQI"
+    }
+  },
+  "industries": {
+    "metaTitle": "Industries",
+    "badge": "Industries",
+    "title": "Built for urban organizations",
+    "description": "citylinks supports municipalities, smart-city programs, research institutions, utilities, and infrastructure partners.",
+    "challenge": "Challenge",
+    "help": "How citylinks helps",
+    "items": {
+      "0": {
+        "title": "Municipalities",
+        "challenge": "Fragmented systems and limited operational visibility across departments.",
+        "help": "Unified platform connecting waste, fleet, traffic, and citizen services.",
+        "modules": [
+          "Waste",
+          "Fleet",
+          "GIS",
+          "Citizen Services"
+        ]
+      },
+      "1": {
+        "title": "Smart Cities",
+        "challenge": "Integrating IoT networks, GIS data, and operational systems at scale.",
+        "help": "Open integration architecture for city-wide digital infrastructure.",
+        "modules": [
+          "IoT",
+          "GIS",
+          "Dashboards",
+          "APIs"
+        ]
+      },
+      "2": {
+        "title": "Universities",
+        "challenge": "Research and pilot projects need realistic urban data platforms.",
+        "help": "Demo environment and research resources for urban technology studies.",
+        "modules": [
+          "Research",
+          "Open Data",
+          "Demo Platform"
+        ]
+      },
+      "3": {
+        "title": "Research Centers",
+        "challenge": "Access to interoperable urban data infrastructure for studies.",
+        "help": "Technical resources, standards documentation, and research directions.",
+        "modules": [
+          "Research",
+          "Standards",
+          "Datasets"
+        ]
+      },
+      "4": {
+        "title": "Public Utilities",
+        "challenge": "Monitoring infrastructure assets across geographic areas.",
+        "help": "GIS-integrated monitoring for utility networks and service areas.",
+        "modules": [
+          "GIS",
+          "Monitoring",
+          "Infrastructure"
+        ]
+      },
+      "5": {
+        "title": "Waste Companies",
+        "challenge": "Optimizing collection routes and bin-level visibility.",
+        "help": "Smart bin monitoring, route optimization, and fleet coordination.",
+        "modules": [
+          "Waste",
+          "Fleet",
+          "Route Optimization"
+        ]
+      }
+    },
+    "ctaTitle": "Discuss your organization's needs",
+    "ctaPrimary": "Contact Us",
+    "ctaSecondary": "View Research"
+  },
+  "roadmap": {
+    "metaTitle": "Roadmap",
+    "badge": "Roadmap",
+    "title": "Building connected city infrastructure",
+    "description": "Our product evolution from connected infrastructure today to research directions for tomorrow.",
+    "milestones": {
+      "0": {
+        "year": "2026",
+        "title": "Website",
+        "description": "Public platform launch and product positioning.",
+        "status": "current"
+      },
+      "1": {
+        "year": "2026",
+        "title": "Prototype",
+        "description": "Frontend platform prototype and dashboard demo.",
+        "status": "current"
+      },
+      "2": {
+        "year": "2026–2027",
+        "title": "Municipal Pilot",
+        "description": "First municipal pilot program deployment.",
+        "status": "next"
+      },
+      "3": {
+        "year": "2027",
+        "title": "First Smart City",
+        "description": "City-wide digital infrastructure deployment.",
+        "status": "future"
+      },
+      "4": {
+        "year": "Future",
+        "title": "AI Platform",
+        "description": "Intelligent systems built on connected infrastructure.",
+        "status": "research"
+      },
+      "5": {
+        "year": "Future",
+        "title": "City Foundation Model",
+        "description": "Research direction for city-scale urban intelligence.",
+        "status": "research"
+      }
+    },
+    "statusLabels": {
+      "current": "Current",
+      "next": "Next",
+      "future": "Future",
+      "research": "Research Direction"
+    },
+    "phases": {
+      "0": {
+        "label": "Today",
+        "description": "IoT, GIS, cloud platform, monitoring, dashboards, data integration."
+      },
+      "1": {
+        "label": "Next",
+        "description": "Expanded deployments, more integrations, city-wide digital infrastructure."
+      },
+      "2": {
+        "label": "Future Research",
+        "description": "Urban intelligence, city simulation, foundation models — research directions only."
+      }
+    },
+    "ctaTitle": "Join us on the journey",
+    "ctaPrimary": "Contact",
+    "ctaSecondary": "About citylinks"
+  },
+  "caseStudies": {
+    "metaTitle": "Case Studies",
+    "badge": "Case Studies",
+    "title": "Real cities. Real impact.",
+    "description": "citylinks case studies will document future municipal deployments, pilot programs, and infrastructure projects.",
+    "disclaimer": "We do not publish case studies until real deployments exist. No customers or municipal contracts are represented here.",
+    "categories": [
+      "Municipal Pilot",
+      "Waste Management",
+      "Mobility",
+      "Environment",
+      "Infrastructure"
+    ],
+    "ctaTitle": "Interested in a pilot program?",
+    "ctaPrimary": "Contact Us"
+  },
+  "research": {
+    "metaTitle": "Research",
+    "badge": "Research",
+    "title": "Researching the infrastructure of future cities",
+    "description": "citylinks is building not only software but knowledge and infrastructure around urban technology.",
+    "challengesTitle": "Urban Challenges",
+    "challengesSubtitle": "Topics we explore in smart city research.",
+    "challenges": [
+      "Urban growth",
+      "Infrastructure complexity",
+      "Waste management",
+      "Mobility",
+      "Climate resilience",
+      "Environmental monitoring",
+      "Data fragmentation",
+      "City interoperability"
+    ],
+    "datasetsTitle": "Open Datasets",
+    "datasetsSubtitle": "Research library interface — public resource placeholders only.",
+    "datasetFilters": [
+      "Mobility",
+      "Waste",
+      "Environment",
+      "Infrastructure",
+      "GIS",
+      "Population",
+      "Urban Planning"
+    ],
+    "datasetsPlaceholder": "Public dataset references will be listed here. No proprietary datasets are claimed.",
+    "whitepapersTitle": "Whitepapers",
+    "whitepapersSubtitle": "Future citylinks research publications.",
+    "whitepapersPlaceholder": "Research paper layouts prepared for future publications.",
+    "standardsTitle": "Open Standards",
+    "standardsSubtitle": "Why interoperability matters for cities.",
+    "standards": [
+      "Open APIs",
+      "GIS standards",
+      "IoT protocols",
+      "Urban data interoperability",
+      "Open data"
+    ],
+    "standardsDesc": "Standards and protocols for connected urban infrastructure.",
+    "futureTitle": "Future Research",
+    "futureSubtitle": "Research directions — not current product capabilities.",
+    "futureTopics": [
+      "Urban digital twins",
+      "City-scale simulation",
+      "Urban data infrastructure",
+      "Predictive infrastructure",
+      "City foundation models",
+      "Autonomous municipal systems"
+    ],
+    "linkTech": "View Technical Resources →",
+    "linkStandards": "Explore Standards →",
+    "ctaTitle": "Collaborate on urban research",
+    "ctaPrimary": "Research Inquiry"
+  },
+  "about": {
+    "metaTitle": "About",
+    "badge": "About",
+    "title": "Building the digital infrastructure of cities",
+    "description": "citylinks connects urban systems into one platform — helping cities understand and operate increasingly complex infrastructure.",
+    "missionTitle": "Our Mission",
+    "mission": "Create technology that helps cities understand and manage increasingly complex infrastructure.",
+    "visionTitle": "Our Vision",
+    "vision": "A future where cities operate through connected, interoperable digital infrastructure.",
+    "whyTitle": "Why citylinks",
+    "whySubtitle": "The opportunity in urban data.",
+    "whyText": "Cities generate enormous amounts of data from infrastructure, sensors, and municipal systems. But these systems often remain fragmented. citylinks aims to connect them into a unified digital layer — making the city visible as one operational system.",
+    "teamTitle": "Team",
+    "teamSubtitle": "Team information will be added as the company grows.",
+    "partnersTitle": "Partners",
+    "partnersSubtitle": "Partnership architecture — no partnerships claimed.",
+    "partnersPlaceholder": "Partner logos and relationships will appear here when established.",
+    "ctaTitle": "Learn more about citylinks",
+    "ctaPrimary": "Contact",
+    "ctaSecondary": "Research"
+  },
+  "contact": {
+    "metaTitle": "Contact",
+    "badge": "Contact",
+    "title": "Get in touch with citylinks",
+    "description": "Book a demo, discuss partnerships, research collaboration, or general inquiries.",
+    "emailLabel": "Email",
+    "emailNote": "Prefer email? Reach us directly at",
+    "inquiryTitle": "Inquiry types",
+    "inquiries": [
+      "Book Demo — Municipal platform walkthrough",
+      "Municipality — City operations and pilots",
+      "Partnership — Integration and co-delivery",
+      "Investor — Company and product vision",
+      "Research — Urban technology collaboration",
+      "General Inquiry — Other questions"
+    ],
+    "form": {
+      "name": "Name",
+      "organization": "Organization",
+      "role": "Role",
+      "email": "Email",
+      "country": "Country",
+      "inquiryType": "Inquiry Type",
+      "message": "Message",
+      "orgType": "Organization Type",
+      "cityRegion": "City / Region",
+      "types": [
+        "Book Demo",
+        "Municipality",
+        "Partnership",
+        "Investor",
+        "Research",
+        "General Inquiry"
+      ]
+    }
+  },
+  "faq": {
+    "metaTitle": "FAQ",
+    "badge": "FAQ",
+    "title": "Frequently asked questions",
+    "description": "Common questions about citylinks and the platform.",
+    "items": {
+      "0": {
+        "q": "What is citylinks?",
+        "a": "citylinks is a unified digital platform that connects urban infrastructure, IoT devices, GIS data, and municipal operational systems into one layer for monitoring and coordination."
+      },
+      "1": {
+        "q": "How does citylinks work?",
+        "a": "citylinks connects existing systems and sensors, collects urban data into one platform, visualizes operations through maps and dashboards, and supports coordinated city services."
+      },
+      "2": {
+        "q": "Who is citylinks designed for?",
+        "a": "Municipal governments, smart-city organizations, research institutions, utilities, infrastructure companies, and urban technology partners."
+      },
+      "3": {
+        "q": "Do cities need new sensors?",
+        "a": "Not necessarily. citylinks is designed to integrate with existing infrastructure and IoT devices where available."
+      },
+      "4": {
+        "q": "Can citylinks integrate with existing infrastructure?",
+        "a": "Yes. Open integration architecture is a core design principle — connecting systems without requiring full replacement."
+      },
+      "5": {
+        "q": "Does citylinks support GIS?",
+        "a": "Yes. GIS integration is central to citylinks — map layers, infrastructure objects, and spatial visualization."
+      },
+      "6": {
+        "q": "Can citylinks connect to IoT devices?",
+        "a": "Yes. IoT connectivity is a core capability — sensors, gateways, and device telemetry."
+      },
+      "7": {
+        "q": "Is citylinks cloud-based?",
+        "a": "The platform architecture is cloud-based, designed for scalable municipal deployments."
+      },
+      "8": {
+        "q": "Can universities use citylinks?",
+        "a": "Yes. citylinks supports research institutions with demo environments and technical resources."
+      },
+      "9": {
+        "q": "Is citylinks currently available?",
+        "a": "citylinks is in early development. The website and dashboard demo represent a prototype — contact us to discuss pilots."
+      }
+    }
+  },
+  "privacy": {
+    "metaTitle": "Privacy Policy",
+    "badge": "Legal",
+    "title": "Privacy Policy",
+    "description": "How citylinks handles website and contact data.",
+    "sections": {
+      "0": {
+        "title": "Data Collection",
+        "content": "citylinks may collect information you provide through contact forms, demo requests, and website interactions."
+      },
+      "1": {
+        "title": "Website Analytics",
+        "content": "We may use analytics tools to understand website usage. Analytics data is aggregated and does not identify individuals."
+      },
+      "2": {
+        "title": "Contact Information",
+        "content": "Information submitted through contact forms is used to respond to inquiries and discuss citylinks services."
+      },
+      "3": {
+        "title": "Cookies",
+        "content": "This website may use cookies for functionality and analytics. You can manage cookie preferences in your browser."
+      },
+      "4": {
+        "title": "Data Retention",
+        "content": "Contact and inquiry data is retained as needed to respond and maintain business records."
+      },
+      "5": {
+        "title": "User Rights",
+        "content": "You may request access to or deletion of personal data by contacting citylinks."
+      },
+      "6": {
+        "title": "Data Protection",
+        "content": "citylinks intends to follow applicable data protection requirements. Legal text should be reviewed before production."
+      },
+      "7": {
+        "title": "Third-Party Services",
+        "content": "The website may use third-party services for hosting, analytics, and communication."
+      },
+      "8": {
+        "title": "GDPR",
+        "content": "citylinks intends to follow applicable GDPR requirements for EU visitors. Formal compliance has not been established."
+      },
+      "9": {
+        "title": "Contact",
+        "content": "For privacy inquiries, contact citylinks through the contact page."
+      }
+    }
+  },
+  "terms": {
+    "metaTitle": "Terms of Service",
+    "badge": "Legal",
+    "title": "Terms of Service",
+    "description": "Terms governing use of the citylinks website and demo environment.",
+    "sections": {
+      "0": {
+        "title": "Use of Website",
+        "content": "This website is provided for informational purposes about citylinks. Content may change without notice."
+      },
+      "1": {
+        "title": "Platform Access",
+        "content": "Access to citylinks platform services requires separate agreement. The demo environment is for evaluation only."
+      },
+      "2": {
+        "title": "Demo Environment",
+        "content": "The dashboard demo displays sample data only. No real city systems, authentication, or production services are provided."
+      },
+      "3": {
+        "title": "Intellectual Property",
+        "content": "citylinks branding, design, and content are protected. Unauthorized reproduction is prohibited."
+      },
+      "4": {
+        "title": "User Responsibilities",
+        "content": "Users must not misuse the website, attempt unauthorized access, or submit false information."
+      },
+      "5": {
+        "title": "Limitations",
+        "content": "citylinks provides this website and demo as-is. No warranties are made regarding availability or accuracy."
+      },
+      "6": {
+        "title": "Third-Party Services",
+        "content": "The website may link to or integrate third-party services governed by their own terms."
+      },
+      "7": {
+        "title": "Changes",
+        "content": "These terms may be updated. Continued use constitutes acceptance of revised terms."
+      },
+      "8": {
+        "title": "Contact",
+        "content": "Questions about these terms may be directed through the contact page."
+      }
+    }
+  },
+  "login": {
+    "metaTitle": "Login"
+  },
+  "dashboard": {
+    "metaTitle": "Dashboard Demo",
+    "overview": "Overview",
+    "cityMap": "City Map",
+    "waste": "Waste",
+    "fleet": "Fleet",
+    "traffic": "Traffic",
+    "environment": "Environment",
+    "publicSafety": "Public Safety",
+    "citizenServices": "Citizen Services",
+    "devices": "Devices",
+    "analytics": "Analytics",
+    "cityOverview": "City Overview",
+    "cityStatus": "City Status",
+    "connectedDevices": "Connected Devices",
+    "activeAlerts": "Active Alerts",
+    "fleetActive": "Fleet Active",
+    "recentAlerts": "Recent Alerts",
+    "demoMap": "Demo map — sample data",
+    "wasteManagement": "Waste Management",
+    "capacity": "Capacity",
+    "congestion": "Congestion",
+    "activeEvents": "Active Events",
+    "avgSpeed": "Avg Speed",
+    "temperature": "Temperature",
+    "humidity": "Humidity",
+    "airQuality": "Air Quality",
+    "noise": "Noise",
+    "flood": "Flood",
+    "placeholders": {
+      "public-safety": "Incident monitoring and alert visibility — demo data.",
+      "citizen-services": "Citizen request routing and status tracking — demo data.",
+      "devices": "Connected device inventory and health status — demo data.",
+      "analytics": "Operational analytics and trend visualization — demo data."
+    },
+    "demoCity": "Demo City"
+  }
+}

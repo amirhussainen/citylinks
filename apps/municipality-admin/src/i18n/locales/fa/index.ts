@@ -1,0 +1,46 @@
+import type { Messages } from '../en';
+import commonMod from './common';
+import nav from './nav';
+import roles from './roles';
+import login from './login';
+import header from './header';
+import dashboard from './dashboard';
+import trashBins from './trashBins';
+import locations from './locations';
+import map from './map';
+import reports from './reports';
+import settings from './settings';
+import fireAlert from './fireAlert';
+import api from './api';
+
+const {
+  appName,
+  appSubtitle,
+  version,
+  municipalitySystem,
+  openMenu,
+  closeMenu,
+  ...commonRest
+} = commonMod;
+
+const fa: Messages = {
+  appName,
+  appSubtitle,
+  version,
+  municipalitySystem,
+  common: { openMenu, closeMenu, ...commonRest },
+  nav,
+  roles,
+  login,
+  header,
+  dashboard,
+  trashBins,
+  locations,
+  map,
+  reports,
+  settings,
+  fireAlert,
+  api,
+};
+
+export default fa;
