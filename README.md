@@ -6,7 +6,7 @@ the data lands in PostgreSQL and is monitored by municipality staff through a
 multilingual admin dashboard with a live map, alerts, and reports. A public
 multilingual website presents the platform.
 
-Built by **Amirhossein Dastgoshadeh** — IoT developer working on smart-city and
+Built by **Amirhossein** — IoT developer working on smart-city and
 smart-agriculture systems in Gilan, Iran. The smart-bin system was pilot-deployed
 in Rudsar.
 
@@ -157,7 +157,7 @@ Planned / TODO:
 
 ## Author
 
-**Amirhossein Dastgoshadeh** — IoT Developer, smart city & smart agriculture.
+**Amirhossein** — IoT Developer, smart city & smart agriculture.
 TODO/FILL_ME: contact / LinkedIn / GitHub profile link.
 
 ## License
