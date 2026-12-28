@@ -4,7 +4,9 @@ Run from this directory:  python3 -m unittest test_udp_listener -v
 No psycopg2 or database is needed; a fake pool stands in for PostgreSQL.
 """
 
+import os
 import unittest
+from unittest import mock
 
 import udp_listener
 
@@ -12,7 +14,7 @@ import udp_listener
 class FakeCursor:
     def __init__(self, conn):
         self.conn = conn
-        self.rowcount = 1
+        self.rowcount = conn.rowcount
         self.closed = False
 
     def execute(self, query, params):
@@ -25,7 +27,8 @@ class FakeCursor:
 
 
 class FakeConnection:
-    def __init__(self, fail_execute=False, fail_rollback=False):
+    def __init__(self, fail_execute=False, fail_rollback=False, rowcount=1):
+        self.rowcount = rowcount
         self.executed = []
         self.committed = False
         self.rolled_back = False
@@ -134,6 +137,50 @@ class UpdateDatabaseTest(unittest.TestCase):
             "full", FakeConnection(fail_execute=True, fail_rollback=True)
         )
         self.assertEqual(pool.returned, [(conn, True)])
+
+    def test_success_reports_true_and_missing_row_reports_false(self):
+        pool = FakePool(FakeConnection())
+        self.assertTrue(udp_listener.update_database("full", "bin-1", pool=pool))
+        # A TARGET_BIN_ID matching no row must not look like success.
+        pool = FakePool(FakeConnection(rowcount=0))
+        self.assertFalse(udp_listener.update_database("full", "nope", pool=pool))
+
+    def test_unknown_message_and_db_error_report_false(self):
+        pool = FakePool(FakeConnection())
+        self.assertFalse(udp_listener.update_database("junk", "bin-1", pool=pool))
+        pool = FakePool(FakeConnection(fail_execute=True))
+        self.assertFalse(udp_listener.update_database("full", "bin-1", pool=pool))
+
+
+class MainTest(unittest.TestCase):
+    def test_exits_nonzero_without_listening_when_db_unavailable(self):
+        env = {"TARGET_BIN_ID": "bin-1"}
+        with mock.patch.dict(os.environ, env), \
+                mock.patch.object(udp_listener, "init_db_pool", return_value=False), \
+                mock.patch.object(
+                    udp_listener.socket, "socket",
+                    side_effect=AssertionError("must not listen without a DB"),
+                ):
+            self.assertEqual(udp_listener.main(), 1)
+
+    def test_invalid_udp_port_is_a_config_error(self):
+        env = {"TARGET_BIN_ID": "bin-1", "UDP_PORT": "not-a-port"}
+        with mock.patch.dict(os.environ, env):
+            self.assertEqual(udp_listener.main(), 2)
+
+    def test_socket_failure_exits_nonzero(self):
+        class FailingSocket:
+            def bind(self, addr):
+                raise OSError("address in use")
+
+        env = {"TARGET_BIN_ID": "bin-1"}
+        with mock.patch.dict(os.environ, env), \
+                mock.patch.object(udp_listener, "init_db_pool", return_value=True), \
+                mock.patch.object(udp_listener, "connection_pool", None), \
+                mock.patch.object(
+                    udp_listener.socket, "socket", return_value=FailingSocket()
+                ):
+            self.assertEqual(udp_listener.main(), 1)
 
 
 if __name__ == "__main__":

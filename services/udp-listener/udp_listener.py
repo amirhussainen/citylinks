@@ -51,12 +51,12 @@ def init_db_pool():
     global connection_pool
 
     db_host = os.environ.get("DB_HOST", "127.0.0.1")
-    db_port = int(os.environ.get("DB_PORT", "5432"))
     db_name = os.environ.get("DB_NAME", "bin_db")
     db_user = os.environ.get("DB_USER", "postgres")
     db_password = _required_env("DB_PASSWORD")
 
     try:
+        db_port = int(os.environ.get("DB_PORT", "5432"))
         import psycopg2.pool
 
         print(f"Attempting to connect to PostgreSQL at {db_host}:{db_port}")
@@ -79,16 +79,21 @@ def init_db_pool():
 
 
 def update_database(message, target_id, pool=None):
-    """Update the trash_bins table based on the received message."""
+    """Update the trash_bins table based on the received message.
+
+    Returns True only when a row was actually updated, so a dropped
+    packet (no pool, unknown message, database error, or a target id
+    that matches no bin) is never reported as a success.
+    """
     pool = pool if pool is not None else connection_pool
     if not pool:
         print("Connection pool not available, skipping database update")
-        return
+        return False
 
     parsed = parse_message(message)
     if parsed is None:
         print(f"Unknown message type: '{message.strip().lower()}' - ignoring")
-        return
+        return False
     column, value = parsed
     print(f"Processing message: '{message.strip().lower()}'")
 
@@ -102,11 +107,19 @@ def update_database(message, target_id, pool=None):
             query = f"UPDATE trash_bins SET {column} = %s WHERE id = %s"
             cursor.execute(query, (value, target_id))
             print(f"Updating {column} to: {value!r}")
+            rows_affected = cursor.rowcount
             conn.commit()
-            print(f"Rows affected: {cursor.rowcount}")
+            print(f"Rows affected: {rows_affected}")
         finally:
             cursor.close()
+        if rows_affected == 0:
+            # A mistyped TARGET_BIN_ID would otherwise look exactly
+            # like a successful update while every reading is lost.
+            print(f"Warning: no trash_bins row with id {target_id!r}; "
+                  "packet not recorded")
+            return False
         print("Database updated successfully")
+        return True
     except Exception as e:
         print(f"Database error: {e}")
         print(f"Error type: {type(e).__name__}")
@@ -122,6 +135,7 @@ def update_database(message, target_id, pool=None):
     finally:
         if conn is not None:
             pool.putconn(conn, close=broken or bool(getattr(conn, "closed", 0)))
+    return False
 
 
 def main():
@@ -130,10 +144,19 @@ def main():
     # TODO: include the bin id in the packet payload to support multiple bins.
     target_id = _required_env("TARGET_BIN_ID")
     udp_ip = os.environ.get("UDP_IP", "0.0.0.0")
-    udp_port = int(os.environ.get("UDP_PORT", "53727"))
+    try:
+        udp_port = int(os.environ.get("UDP_PORT", "53727"))
+    except ValueError:
+        print(f"Invalid UDP_PORT: {os.environ.get('UDP_PORT')!r}")
+        return 2
 
     print("Starting UDP to PostgreSQL listener...")
-    init_db_pool()
+    if not init_db_pool():
+        # Listening without a database would silently drop every
+        # packet for as long as the process stays up. Exit nonzero
+        # instead so a supervisor restarts us once the DB is back.
+        print("Database unavailable; not listening, exiting")
+        return 1
 
     try:
         sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
@@ -147,7 +170,9 @@ def main():
     except Exception as e:
         print(f"Failed to create UDP socket: {e}")
         print(f"Error type: {type(e).__name__}")
-        return
+        if connection_pool:
+            connection_pool.closeall()
+        return 1
 
     try:
         while True:
@@ -167,6 +192,7 @@ def main():
         if connection_pool:
             connection_pool.closeall()
         print("Closed")
+    return 0
 
 
 if __name__ == "__main__":
